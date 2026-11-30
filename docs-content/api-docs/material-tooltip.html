@@ -348,12 +348,12 @@ showing on touch devices.</li>
 
 <tr class="docs-api-properties-row">
   <td class="docs-api-properties-name-cell"><p class="docs-api-property-name">
-      <code>detectHoverCapability: <code class="docs-api-property-type">boolean | (() =&gt; boolean)</code></code>
+      <code>detectHoverCapability: <code class="docs-api-property-type">boolean | &#39;hybrid&#39; | (() =&gt; boolean | &#39;hybrid&#39;)</code></code>
     </p>
   </td>
   <td class="docs-api-property-description"><p>By default the tooltip attempts to detect whether the user&#39;s device is able to hover by
 consulting the <code>Platform</code> provider that was created a long time ago and is based on
-some data points that may not be entirely accurate anymore (e.g. user agent string and
+data points that may not be entirely accurate anymore (e.g. user agent string and
 Android/iOS-specific APIs), however changing them will break existing users. You can use this
 config property to opt into a more modern detection mechanism.</p>
 <p>The supported values include:</p>
@@ -361,10 +361,14 @@ config property to opt into a more modern detection mechanism.</p>
 <li><code>false</code> - Default value. Detection is based on the <code>Platform</code> provider.</li>
 <li><code>true</code> - The tooltip will use the <code>any-hover</code> media query for more accurate detection.
 Note that this may break existing unit tests running in a headless browser.</li>
-<li><code>() =&gt; boolean</code> - If the automatic detection doesn&#39;t work properly in your case (e.g. the
-<code>any-hover</code> media query isn&#39;t supported) and you&#39;re able to detect more accurately, you can
-pass in a function that will be used for detection instead. It should return <code>true</code> if the
-device <strong>has the ability to hover</strong>, or <code>false</code> if it cannot.</li>
+<li><code>&#39;hybrid&#39;</code> - Enables hybrid mode for devices that support both mouse and touch input. Both
+mouse and touch events are bound, and synthetic mouse events originating from touch
+interactions are ignored via <code>sourceCapabilities.firesTouchEvents</code>.</li>
+<li><code>() =&gt; boolean | &#39;hybrid&#39;</code> - If the automatic detection doesn&#39;t work properly in your case
+(e.g. the <code>any-hover</code> media query isn&#39;t supported) and you&#39;re able to detect more accurately,
+you can pass in a function that will be used for detection instead. It should return <code>true</code> if
+the device <strong>has the ability to hover</strong>, <code>false</code> if it cannot, or <code>&#39;hybrid&#39;</code> if it supports
+both mouse and touch input.</li>
 </ul>
 </td>
 </tr>
