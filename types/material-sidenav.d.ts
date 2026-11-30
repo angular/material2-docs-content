@@ -1,5 +1,4 @@
 import * as i0 from '@angular/core';
-import { OnDestroy } from '@angular/core';
 import { MatSidenav } from '@angular/material/sidenav';
 import * as _angular_forms from '@angular/forms';
 import { FormControl } from '@angular/forms';
@@ -83,14 +82,11 @@ declare class SidenavPositionExample {
 }
 
 /** @title Responsive sidenav */
-declare class SidenavResponsiveExample implements OnDestroy {
+declare class SidenavResponsiveExample {
     protected readonly fillerNav: string[];
     protected readonly fillerContent: string[];
-    protected readonly isMobile: i0.WritableSignal<boolean>;
-    private readonly _mobileQuery;
-    private readonly _mobileQueryListener;
-    constructor();
-    ngOnDestroy(): void;
+    private readonly _breakpointObserver;
+    protected readonly isMobile: i0.Signal<boolean>;
     protected readonly shouldRun: boolean;
     static ɵfac: i0.ɵɵFactoryDeclaration<SidenavResponsiveExample, never>;
     static ɵcmp: i0.ɵɵComponentDeclaration<SidenavResponsiveExample, "sidenav-responsive-example", never, {}, {}, never, never, true, never>;

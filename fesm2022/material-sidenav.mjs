@@ -19,11 +19,13 @@ import { MatInputModule } from '@angular/material/input';
 import * as i1$4 from '@angular/material/radio';
 import { MatRadioModule } from '@angular/material/radio';
 import { ConfigurableFocusTrapFactory, FocusTrapFactory } from '@angular/cdk/a11y';
-import { MediaMatcher } from '@angular/cdk/layout';
+import { BreakpointObserver } from '@angular/cdk/layout';
+import { toSignal } from '@angular/core/rxjs-interop';
 import * as i1$5 from '@angular/material/list';
 import { MatListModule } from '@angular/material/list';
 import * as i3$1 from '@angular/material/icon';
 import { MatIconModule } from '@angular/material/icon';
+import { map } from 'rxjs/operators';
 
 class SidenavAutosizeExample {
   showFiller = signal(false, ...(ngDevMode ? [{
@@ -810,21 +812,10 @@ class SidenavResponsiveExample {
        laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
        voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
        cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`);
-  isMobile = signal(true, ...(ngDevMode ? [{
-    debugName: "isMobile"
-  }] : []));
-  _mobileQuery;
-  _mobileQueryListener;
-  constructor() {
-    const media = inject(MediaMatcher);
-    this._mobileQuery = media.matchMedia('(max-width: 600px)');
-    this.isMobile.set(this._mobileQuery.matches);
-    this._mobileQueryListener = () => this.isMobile.set(this._mobileQuery.matches);
-    this._mobileQuery.addEventListener('change', this._mobileQueryListener);
-  }
-  ngOnDestroy() {
-    this._mobileQuery.removeEventListener('change', this._mobileQueryListener);
-  }
+  _breakpointObserver = inject(BreakpointObserver);
+  isMobile = toSignal(this._breakpointObserver.observe('(max-width: 600px)').pipe(map(result => result.matches)), {
+    initialValue: true
+  });
   shouldRun = /(^|.)(stackblitz|webcontainer).(io|com)$/.test(window.location.host);
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
@@ -917,8 +908,7 @@ i0.ɵɵngDeclareClassMetadata({
       template: "@if (shouldRun) {\n  <div class=\"example-container\" [class.example-is-mobile]=\"isMobile()\">\n    <mat-toolbar class=\"example-toolbar\">\n      <button matIconButton (click)=\"snav.toggle()\"><mat-icon>menu</mat-icon></button>\n      <h1 class=\"example-app-name\">Responsive App</h1>\n    </mat-toolbar>\n\n    <mat-sidenav-container class=\"example-sidenav-container\"\n                          [style.marginTop.px]=\"isMobile() ? 56 : 0\">\n      <mat-sidenav #snav [mode]=\"isMobile() ? 'over' : 'side'\"\n                  [fixedInViewport]=\"isMobile()\" fixedTopGap=\"56\">\n        <mat-nav-list>\n          @for (nav of fillerNav; track nav) {\n            <a mat-list-item>{{nav}}</a>\n          }\n        </mat-nav-list>\n      </mat-sidenav>\n\n      <mat-sidenav-content>\n        @for (content of fillerContent; track content) {\n    <p>{{content}}</p>\n  }\n      </mat-sidenav-content>\n    </mat-sidenav-container>\n  </div>\n} @else {\n  <div>Please open on Stackblitz to see result</div>\n}\n",
       styles: [".example-container {\n  display: flex;\n  flex-direction: column;\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  left: 0;\n  right: 0;\n}\n\n.example-is-mobile .example-toolbar {\n  position: fixed;\n  /* Make sure the toolbar will stay on top of the content as it scrolls past. */\n  z-index: 2;\n}\n\nh1.example-app-name {\n  margin-left: 8px;\n}\n\n.example-sidenav-container {\n  /* When the sidenav is not fixed, stretch the sidenav container to fill the available space. This\n     causes `<mat-sidenav-content>` to act as our scrolling element for desktop layouts. */\n  flex: 1;\n}\n\n.example-is-mobile .example-sidenav-container {\n  /* When the sidenav is fixed, don't constrain the height of the sidenav container. This allows the\n     `<body>` to be our scrolling element for mobile layouts. */\n  flex: 1 0 auto;\n}\n"]
     }]
-  }],
-  ctorParameters: () => []
+  }]
 });
 
 class SidenavHarnessExample {

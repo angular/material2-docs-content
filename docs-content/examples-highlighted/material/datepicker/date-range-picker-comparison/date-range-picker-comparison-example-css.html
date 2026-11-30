@@ -1,3 +1,11 @@
 <span class="hljs-selector-class">.example-form-field</span> {
   <span class="hljs-attribute">margin</span>: <span class="hljs-number">0</span> <span class="hljs-number">8px</span> <span class="hljs-number">16px</span> <span class="hljs-number">0</span>;
 }
+
+<span class="hljs-comment">/* The calendar renders in an overlay outside of this component, so the override has to target
+   the panel class. It gives the comparison range a colour that is clearly different from the
+   primary range, which the default M3 themes don&#x27;t always do. */</span>
+<span class="hljs-selector-class">.example-comparison-panel</span> {
+  <span class="hljs-attr">--mat-datepicker-calendar-date-in-comparison-range-state-background-color</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">249</span>, <span class="hljs-number">171</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0.3</span>);
+  <span class="hljs-attr">--mat-datepicker-calendar-date-in-overlap-range-state-background-color</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">249</span>, <span class="hljs-number">171</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0.6</span>);
+}
