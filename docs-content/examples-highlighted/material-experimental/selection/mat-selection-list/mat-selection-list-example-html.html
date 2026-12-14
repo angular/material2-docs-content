@@ -17,10 +17,10 @@ Selected: {{selected1}}
 <span class="hljs-tag">&lt;<span class="hljs-name">h3</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">code</span>&gt;</span>mat-checkbox<span class="hljs-tag">&lt;/<span class="hljs-name">code</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">h3</span>&gt;</span>
 Selected: {{selected2}}
 <span class="hljs-tag">&lt;<span class="hljs-name">ul</span> <span class="hljs-attr">matSelection</span> [<span class="hljs-attr">dataSource</span>]=<span class="hljs-string">&quot;data&quot;</span> [<span class="hljs-attr">matSelectionMultiple</span>]=<span class="hljs-string">&quot;true&quot;</span> (<span class="hljs-attr">matSelectionChange</span>)=<span class="hljs-string">&quot;selected2 = getCurrentSelected($event)&quot;</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectAll</span> #<span class="hljs-attr">toggle1</span>=<span class="hljs-string">&quot;matSelectAll&quot;</span> [<span class="hljs-attr">indeterminate</span>]=<span class="hljs-string">&quot;toggle1.indeterminate | async&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-checkbox</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectAll</span> #<span class="hljs-attr">toggle1</span>=<span class="hljs-string">&quot;matSelectAll&quot;</span> [<span class="hljs-attr">indeterminate</span>]=<span class="hljs-string">&quot;toggle1.indeterminate | async&quot;</span> /&gt;</span>
   @for (item of data; track item) {
   <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
-    <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-checkbox</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span> /&gt;</span>
     {{item}}
   <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
 }
@@ -31,7 +31,7 @@ Selected: {{selected3}}
 <span class="hljs-tag">&lt;<span class="hljs-name">ul</span> <span class="hljs-attr">matSelection</span> [<span class="hljs-attr">dataSource</span>]=<span class="hljs-string">&quot;data&quot;</span> [<span class="hljs-attr">matSelectionMultiple</span>]=<span class="hljs-string">&quot;false&quot;</span> (<span class="hljs-attr">matSelectionChange</span>)=<span class="hljs-string">&quot;selected3 = getCurrentSelected($event)&quot;</span>&gt;</span>
   @for (item of data; track item) {
     <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
-      <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-checkbox</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span> /&gt;</span>
       {{item}}
     <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
   }
@@ -40,10 +40,10 @@ Selected: {{selected3}}
 <span class="hljs-tag">&lt;<span class="hljs-name">h3</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">code</span>&gt;</span>with trackBy<span class="hljs-tag">&lt;/<span class="hljs-name">code</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">h3</span>&gt;</span>
 Selected: {{selected4}}
 <span class="hljs-tag">&lt;<span class="hljs-name">ul</span> <span class="hljs-attr">matSelection</span> [<span class="hljs-attr">dataSource</span>]=<span class="hljs-string">&quot;data&quot;</span> [<span class="hljs-attr">matSelectionMultiple</span>]=<span class="hljs-string">&quot;true&quot;</span> [<span class="hljs-attr">trackBy</span>]=<span class="hljs-string">&quot;trackByFn&quot;</span> (<span class="hljs-attr">matSelectionChange</span>)=<span class="hljs-string">&quot;selected4 = getCurrentSelected($event)&quot;</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectAll</span> #<span class="hljs-attr">toggle2</span>=<span class="hljs-string">&quot;matSelectAll&quot;</span> [<span class="hljs-attr">indeterminate</span>]=<span class="hljs-string">&quot;toggle2.indeterminate | async&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-checkbox</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectAll</span> #<span class="hljs-attr">toggle2</span>=<span class="hljs-string">&quot;matSelectAll&quot;</span> [<span class="hljs-attr">indeterminate</span>]=<span class="hljs-string">&quot;toggle2.indeterminate | async&quot;</span> /&gt;</span>
   @for (item of data; track trackByFn(i, item); let i = $index) {
     <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
-      <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span> [<span class="hljs-attr">matSelectionToggleIndex</span>]=<span class="hljs-string">&quot;i&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-checkbox</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">mat-checkbox</span> <span class="hljs-attr">matSelectionToggle</span> [<span class="hljs-attr">matSelectionToggleValue</span>]=<span class="hljs-string">&quot;item&quot;</span> [<span class="hljs-attr">matSelectionToggleIndex</span>]=<span class="hljs-string">&quot;i&quot;</span> /&gt;</span>
       {{item}}
     <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
   }

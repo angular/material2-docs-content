@@ -27,7 +27,7 @@ class ProgressBarBufferExample {
     isStandalone: true,
     selector: "progress-bar-buffer-example",
     ngImport: i0,
-    template: "<mat-progress-bar mode=\"buffer\"></mat-progress-bar>\n",
+    template: "<mat-progress-bar mode=\"buffer\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatProgressBarModule
@@ -51,7 +51,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-buffer-example',
       imports: [MatProgressBarModule],
-      template: "<mat-progress-bar mode=\"buffer\"></mat-progress-bar>\n"
+      template: "<mat-progress-bar mode=\"buffer\" />\n"
     }]
   }]
 });
@@ -81,7 +81,7 @@ class ProgressBarConfigurableExample {
     isStandalone: true,
     selector: "progress-bar-configurable-example",
     ngImport: i0,
-    template: "<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Progress bar configuration</h2>\n\n    <section class=\"example-section\">\n      <label class=\"example-margin\">Mode:</label>\n      <mat-radio-group [(ngModel)]=\"mode\">\n        <mat-radio-button class=\"example-margin\" value=\"determinate\">\n          Determinate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"indeterminate\">\n          Indeterminate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"buffer\">\n          Buffer\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"query\">\n          Query\n        </mat-radio-button>\n      </mat-radio-group>\n    </section>\n\n    @if (mode() === 'determinate' || mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Progress:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"value\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n    @if (mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Buffer:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"bufferValue\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n  </mat-card-content>\n</mat-card>\n\n<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Result</h2>\n\n    <section class=\"example-section\">\n      <mat-progress-bar\n          class=\"example-margin\"\n          [mode]=\"mode()\"\n          [value]=\"value()\"\n          [bufferValue]=\"bufferValue()\">\n      </mat-progress-bar>\n    </section>\n  </mat-card-content>\n</mat-card>\n",
+    template: "<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Progress bar configuration</h2>\n\n    <section class=\"example-section\">\n      <label class=\"example-margin\">Mode:</label>\n      <mat-radio-group [(ngModel)]=\"mode\">\n        <mat-radio-button class=\"example-margin\" value=\"determinate\">\n          Determinate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"indeterminate\">\n          Indeterminate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"buffer\">\n          Buffer\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"query\">\n          Query\n        </mat-radio-button>\n      </mat-radio-group>\n    </section>\n\n    @if (mode() === 'determinate' || mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Progress:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"value\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n    @if (mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Buffer:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"bufferValue\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n  </mat-card-content>\n</mat-card>\n\n<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Result</h2>\n\n    <section class=\"example-section\">\n      <mat-progress-bar class=\"example-margin\"\n          [mode]=\"mode()\"\n          [value]=\"value()\"\n          [bufferValue]=\"bufferValue()\" />\n    </section>\n  </mat-card-content>\n</mat-card>\n",
     styles: [".example-h2 {\n  margin: 10px;\n}\n\n.example-section {\n  display: flex;\n  align-content: center;\n  align-items: center;\n  height: 60px;\n}\n\n.example-margin {\n  margin: 0 10px;\n}\n\n.example-card {\n  margin-bottom: 10px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -174,7 +174,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-configurable-example',
       imports: [MatCardModule, MatRadioModule, FormsModule, MatSliderModule, MatProgressBarModule],
-      template: "<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Progress bar configuration</h2>\n\n    <section class=\"example-section\">\n      <label class=\"example-margin\">Mode:</label>\n      <mat-radio-group [(ngModel)]=\"mode\">\n        <mat-radio-button class=\"example-margin\" value=\"determinate\">\n          Determinate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"indeterminate\">\n          Indeterminate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"buffer\">\n          Buffer\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"query\">\n          Query\n        </mat-radio-button>\n      </mat-radio-group>\n    </section>\n\n    @if (mode() === 'determinate' || mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Progress:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"value\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n    @if (mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Buffer:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"bufferValue\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n  </mat-card-content>\n</mat-card>\n\n<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Result</h2>\n\n    <section class=\"example-section\">\n      <mat-progress-bar\n          class=\"example-margin\"\n          [mode]=\"mode()\"\n          [value]=\"value()\"\n          [bufferValue]=\"bufferValue()\">\n      </mat-progress-bar>\n    </section>\n  </mat-card-content>\n</mat-card>\n",
+      template: "<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Progress bar configuration</h2>\n\n    <section class=\"example-section\">\n      <label class=\"example-margin\">Mode:</label>\n      <mat-radio-group [(ngModel)]=\"mode\">\n        <mat-radio-button class=\"example-margin\" value=\"determinate\">\n          Determinate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"indeterminate\">\n          Indeterminate\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"buffer\">\n          Buffer\n        </mat-radio-button>\n        <mat-radio-button class=\"example-margin\" value=\"query\">\n          Query\n        </mat-radio-button>\n      </mat-radio-group>\n    </section>\n\n    @if (mode() === 'determinate' || mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Progress:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"value\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n    @if (mode() === 'buffer') {\n      <section class=\"example-section\">\n        <label class=\"example-margin\">Buffer:</label>\n        <mat-slider class=\"example-margin\">\n          <input type=\"range\" [(ngModel)]=\"bufferValue\" matSliderThumb>\n        </mat-slider>\n      </section>\n    }\n  </mat-card-content>\n</mat-card>\n\n<mat-card class=\"example-card\">\n  <mat-card-content>\n    <h2 class=\"example-h2\">Result</h2>\n\n    <section class=\"example-section\">\n      <mat-progress-bar class=\"example-margin\"\n          [mode]=\"mode()\"\n          [value]=\"value()\"\n          [bufferValue]=\"bufferValue()\" />\n    </section>\n  </mat-card-content>\n</mat-card>\n",
       styles: [".example-h2 {\n  margin: 10px;\n}\n\n.example-section {\n  display: flex;\n  align-content: center;\n  align-items: center;\n  height: 60px;\n}\n\n.example-margin {\n  margin: 0 10px;\n}\n\n.example-card {\n  margin-bottom: 10px;\n}\n"]
     }]
   }]
@@ -196,7 +196,7 @@ class ProgressBarDeterminateExample {
     isStandalone: true,
     selector: "progress-bar-determinate-example",
     ngImport: i0,
-    template: "<mat-progress-bar mode=\"determinate\" value=\"40\"></mat-progress-bar>\n",
+    template: "<mat-progress-bar mode=\"determinate\" value=\"40\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatProgressBarModule
@@ -220,7 +220,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-determinate-example',
       imports: [MatProgressBarModule],
-      template: "<mat-progress-bar mode=\"determinate\" value=\"40\"></mat-progress-bar>\n"
+      template: "<mat-progress-bar mode=\"determinate\" value=\"40\" />\n"
     }]
   }]
 });
@@ -241,7 +241,7 @@ class ProgressBarIndeterminateExample {
     isStandalone: true,
     selector: "progress-bar-indeterminate-example",
     ngImport: i0,
-    template: "<mat-progress-bar mode=\"indeterminate\"></mat-progress-bar>\n",
+    template: "<mat-progress-bar mode=\"indeterminate\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatProgressBarModule
@@ -265,7 +265,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-indeterminate-example',
       imports: [MatProgressBarModule],
-      template: "<mat-progress-bar mode=\"indeterminate\"></mat-progress-bar>\n"
+      template: "<mat-progress-bar mode=\"indeterminate\" />\n"
     }]
   }]
 });
@@ -286,7 +286,7 @@ class ProgressBarQueryExample {
     isStandalone: true,
     selector: "progress-bar-query-example",
     ngImport: i0,
-    template: "<mat-progress-bar mode=\"query\"></mat-progress-bar>\n",
+    template: "<mat-progress-bar mode=\"query\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatProgressBarModule
@@ -310,7 +310,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-query-example',
       imports: [MatProgressBarModule],
-      template: "<mat-progress-bar mode=\"query\"></mat-progress-bar>\n"
+      template: "<mat-progress-bar mode=\"query\" />\n"
     }]
   }]
 });
@@ -334,7 +334,7 @@ class ProgressBarHarnessExample {
     isStandalone: true,
     selector: "progress-bar-harness-example",
     ngImport: i0,
-    template: "<mat-progress-bar mode=\"determinate\" [value]=\"value()\"></mat-progress-bar>\n<mat-progress-bar mode=\"indeterminate\"></mat-progress-bar>\n",
+    template: "<mat-progress-bar mode=\"determinate\" [value]=\"value()\" />\n<mat-progress-bar mode=\"indeterminate\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatProgressBarModule
@@ -358,7 +358,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'progress-bar-harness-example',
       imports: [MatProgressBarModule],
-      template: "<mat-progress-bar mode=\"determinate\" [value]=\"value()\"></mat-progress-bar>\n<mat-progress-bar mode=\"indeterminate\"></mat-progress-bar>\n"
+      template: "<mat-progress-bar mode=\"determinate\" [value]=\"value()\" />\n<mat-progress-bar mode=\"indeterminate\" />\n"
     }]
   }]
 });

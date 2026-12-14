@@ -51,7 +51,7 @@ class DateRangePickerComparisonExample {
     selector: "date-range-picker-comparison-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>First campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignOne\"\n    [rangePicker]=\"campaignOnePicker\"\n    [comparisonStart]=\"campaignTwo.value.start\"\n    [comparisonEnd]=\"campaignTwo.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignOnePicker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #campaignOnePicker panelClass=\"example-comparison-panel\"></mat-date-range-picker>\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Second campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignTwo\"\n    [rangePicker]=\"campaignTwoPicker\"\n    [comparisonStart]=\"campaignOne.value.start\"\n    [comparisonEnd]=\"campaignOne.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignTwoPicker\"></mat-datepicker-toggle>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-date-range-picker #campaignTwoPicker panelClass=\"example-comparison-panel\"></mat-date-range-picker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>First campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignOne\"\n    [rangePicker]=\"campaignOnePicker\"\n    [comparisonStart]=\"campaignTwo.value.start\"\n    [comparisonEnd]=\"campaignTwo.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignOnePicker\" />\n  <mat-date-range-picker #campaignOnePicker panelClass=\"example-comparison-panel\" />\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Second campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignTwo\"\n    [rangePicker]=\"campaignTwoPicker\"\n    [comparisonStart]=\"campaignOne.value.start\"\n    [comparisonEnd]=\"campaignOne.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignTwoPicker\" />\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-date-range-picker #campaignTwoPicker panelClass=\"example-comparison-panel\" />\n</mat-form-field>\n",
     styles: [".example-form-field {\n  margin: 0 8px 16px 0;\n}\n\n/* The calendar renders in an overlay outside of this component, so the override has to target\n   the panel class. It gives the comparison range a colour that is clearly different from the\n   primary range, which the default M3 themes don't always do. */\n.example-comparison-panel {\n  --mat-datepicker-calendar-date-in-comparison-range-state-background-color: rgba(249, 171, 0, 0.3);\n  --mat-datepicker-calendar-date-in-overlap-range-state-background-color: rgba(249, 171, 0, 0.6);\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -153,7 +153,7 @@ i0.ɵɵngDeclareClassMetadata({
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatDatepickerModule, FormsModule, ReactiveFormsModule],
       encapsulation: ViewEncapsulation.None,
-      template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>First campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignOne\"\n    [rangePicker]=\"campaignOnePicker\"\n    [comparisonStart]=\"campaignTwo.value.start\"\n    [comparisonEnd]=\"campaignTwo.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignOnePicker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #campaignOnePicker panelClass=\"example-comparison-panel\"></mat-date-range-picker>\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Second campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignTwo\"\n    [rangePicker]=\"campaignTwoPicker\"\n    [comparisonStart]=\"campaignOne.value.start\"\n    [comparisonEnd]=\"campaignOne.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignTwoPicker\"></mat-datepicker-toggle>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-date-range-picker #campaignTwoPicker panelClass=\"example-comparison-panel\"></mat-date-range-picker>\n</mat-form-field>\n",
+      template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>First campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignOne\"\n    [rangePicker]=\"campaignOnePicker\"\n    [comparisonStart]=\"campaignTwo.value.start\"\n    [comparisonEnd]=\"campaignTwo.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignOnePicker\" />\n  <mat-date-range-picker #campaignOnePicker panelClass=\"example-comparison-panel\" />\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Second campaign</mat-label>\n  <mat-date-range-input\n    [formGroup]=\"campaignTwo\"\n    [rangePicker]=\"campaignTwoPicker\"\n    [comparisonStart]=\"campaignOne.value.start\"\n    [comparisonEnd]=\"campaignOne.value.end\">\n    <input matStartDate placeholder=\"Start date\" formControlName=\"start\">\n    <input matEndDate placeholder=\"End date\" formControlName=\"end\">\n  </mat-date-range-input>\n  <mat-datepicker-toggle matIconSuffix [for]=\"campaignTwoPicker\" />\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-date-range-picker #campaignTwoPicker panelClass=\"example-comparison-panel\" />\n</mat-form-field>\n",
       styles: [".example-form-field {\n  margin: 0 8px 16px 0;\n}\n\n/* The calendar renders in an overlay outside of this component, so the override has to target\n   the panel class. It gives the comparison range a colour that is clearly different from the\n   primary range, which the default M3 themes don't always do. */\n.example-comparison-panel {\n  --mat-datepicker-calendar-date-in-comparison-range-state-background-color: rgba(249, 171, 0, 0.3);\n  --mat-datepicker-calendar-date-in-overlap-range-state-background-color: rgba(249, 171, 0, 0.6);\n}\n"]
     }]
   }]
@@ -180,7 +180,7 @@ class DateRangePickerFormsExample {
     selector: "date-range-picker-forms-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [formGroup]=\"range\" [rangePicker]=\"picker\">\n    <input matStartDate formControlName=\"start\" placeholder=\"Start date\">\n    <input matEndDate formControlName=\"end\" placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n\n  @if (range.controls.start.hasError('matStartDateInvalid')) {\n    <mat-error>Invalid start date</mat-error>\n  }\n  @if (range.controls.end.hasError('matEndDateInvalid')) {\n    <mat-error>Invalid end date</mat-error>\n  }\n</mat-form-field>\n\n<p>Selected range: {{range.value | json}}</p>\n",
+    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [formGroup]=\"range\" [rangePicker]=\"picker\">\n    <input matStartDate formControlName=\"start\" placeholder=\"Start date\">\n    <input matEndDate formControlName=\"end\" placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n\n  @if (range.controls.start.hasError('matStartDateInvalid')) {\n    <mat-error>Invalid start date</mat-error>\n  }\n  @if (range.controls.end.hasError('matEndDateInvalid')) {\n    <mat-error>Invalid end date</mat-error>\n  }\n</mat-form-field>\n\n<p>Selected range: {{range.value | json}}</p>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -288,7 +288,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'date-range-picker-forms-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatDatepickerModule, FormsModule, ReactiveFormsModule, JsonPipe],
-      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [formGroup]=\"range\" [rangePicker]=\"picker\">\n    <input matStartDate formControlName=\"start\" placeholder=\"Start date\">\n    <input matEndDate formControlName=\"end\" placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n\n  @if (range.controls.start.hasError('matStartDateInvalid')) {\n    <mat-error>Invalid start date</mat-error>\n  }\n  @if (range.controls.end.hasError('matEndDateInvalid')) {\n    <mat-error>Invalid end date</mat-error>\n  }\n</mat-form-field>\n\n<p>Selected range: {{range.value | json}}</p>\n"
+      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [formGroup]=\"range\" [rangePicker]=\"picker\">\n    <input matStartDate formControlName=\"start\" placeholder=\"Start date\">\n    <input matEndDate formControlName=\"end\" placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n\n  @if (range.controls.start.hasError('matStartDateInvalid')) {\n    <mat-error>Invalid start date</mat-error>\n  }\n  @if (range.controls.end.hasError('matEndDateInvalid')) {\n    <mat-error>Invalid end date</mat-error>\n  }\n</mat-form-field>\n\n<p>Selected range: {{range.value | json}}</p>\n"
     }]
   }]
 });
@@ -310,7 +310,7 @@ class DateRangePickerOverviewExample {
     selector: "date-range-picker-overview-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -378,7 +378,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'date-range-picker-overview-example',
       imports: [MatFormFieldModule, MatDatepickerModule],
       providers: [provideNativeDateAdapter()],
-      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -447,7 +447,7 @@ class DateRangePickerSelectionStrategyExample {
       useClass: FiveDayRangeSelectionStrategy
     }, provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -518,7 +518,7 @@ i0.ɵɵngDeclareClassMetadata({
         useClass: FiveDayRangeSelectionStrategy
       }, provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatDatepickerModule],
-      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-date-range-picker #picker></mat-date-range-picker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"picker\">\n    <input matStartDate placeholder=\"Start date\">\n    <input matEndDate placeholder=\"End date\">\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-date-range-picker #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -540,7 +540,7 @@ class DatepickerActionsExample {
     selector: "datepicker-actions-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"datepicker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"datepicker\"></mat-datepicker-toggle>\n  <!-- #docregion datepicker-actions -->\n  <mat-datepicker #datepicker>\n    <mat-datepicker-actions>\n      <button matButton matDatepickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDatepickerApply>Apply</button>\n    </mat-datepicker-actions>\n  </mat-datepicker>\n  <!-- #enddocregion datepicker-actions -->\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"rangePicker\">\n    <input matStartDate placeholder=\"Start date\" />\n    <input matEndDate placeholder=\"End date\" />\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"rangePicker\"></mat-datepicker-toggle>\n  <!-- #docregion date-range-picker-actions -->\n  <mat-date-range-picker #rangePicker>\n    <mat-date-range-picker-actions>\n      <button matButton matDateRangePickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDateRangePickerApply>Apply</button>\n    </mat-date-range-picker-actions>\n  </mat-date-range-picker>\n  <!-- #enddocregion date-range-picker-actions -->\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"datepicker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"datepicker\" />\n  <!-- #docregion datepicker-actions -->\n  <mat-datepicker #datepicker>\n    <mat-datepicker-actions>\n      <button matButton matDatepickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDatepickerApply>Apply</button>\n    </mat-datepicker-actions>\n  </mat-datepicker>\n  <!-- #enddocregion datepicker-actions -->\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"rangePicker\">\n    <input matStartDate placeholder=\"Start date\" />\n    <input matEndDate placeholder=\"End date\" />\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"rangePicker\" />\n  <!-- #docregion date-range-picker-actions -->\n  <mat-date-range-picker #rangePicker>\n    <mat-date-range-picker-actions>\n      <button matButton matDateRangePickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDateRangePickerApply>Apply</button>\n    </mat-date-range-picker-actions>\n  </mat-date-range-picker>\n  <!-- #enddocregion date-range-picker-actions -->\n</mat-form-field>\n",
     styles: [".example-form-field {\n  margin-right: 20px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -650,7 +650,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-actions-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, MatButtonModule],
-      template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"datepicker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"datepicker\"></mat-datepicker-toggle>\n  <!-- #docregion datepicker-actions -->\n  <mat-datepicker #datepicker>\n    <mat-datepicker-actions>\n      <button matButton matDatepickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDatepickerApply>Apply</button>\n    </mat-datepicker-actions>\n  </mat-datepicker>\n  <!-- #enddocregion datepicker-actions -->\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"rangePicker\">\n    <input matStartDate placeholder=\"Start date\" />\n    <input matEndDate placeholder=\"End date\" />\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"rangePicker\"></mat-datepicker-toggle>\n  <!-- #docregion date-range-picker-actions -->\n  <mat-date-range-picker #rangePicker>\n    <mat-date-range-picker-actions>\n      <button matButton matDateRangePickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDateRangePickerApply>Apply</button>\n    </mat-date-range-picker-actions>\n  </mat-date-range-picker>\n  <!-- #enddocregion date-range-picker-actions -->\n</mat-form-field>\n",
+      template: "<mat-form-field class=\"example-form-field\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"datepicker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"datepicker\" />\n  <!-- #docregion datepicker-actions -->\n  <mat-datepicker #datepicker>\n    <mat-datepicker-actions>\n      <button matButton matDatepickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDatepickerApply>Apply</button>\n    </mat-datepicker-actions>\n  </mat-datepicker>\n  <!-- #enddocregion datepicker-actions -->\n</mat-form-field>\n\n<mat-form-field class=\"example-form-field\">\n  <mat-label>Enter a date range</mat-label>\n  <mat-date-range-input [rangePicker]=\"rangePicker\">\n    <input matStartDate placeholder=\"Start date\" />\n    <input matEndDate placeholder=\"End date\" />\n  </mat-date-range-input>\n  <mat-hint>MM/DD/YYYY \u2013 MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"rangePicker\" />\n  <!-- #docregion date-range-picker-actions -->\n  <mat-date-range-picker #rangePicker>\n    <mat-date-range-picker-actions>\n      <button matButton matDateRangePickerCancel>Cancel</button>\n      <button matButton=\"elevated\" matDateRangePickerApply>Apply</button>\n    </mat-date-range-picker-actions>\n  </mat-date-range-picker>\n  <!-- #enddocregion date-range-picker-actions -->\n</mat-form-field>\n",
       styles: [".example-form-field {\n  margin-right: 20px;\n}\n"]
     }]
   }]
@@ -673,7 +673,7 @@ class DatepickerApiExample {
     selector: "datepicker-api-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n<button matButton=\"elevated\" (click)=\"picker.open()\">Open</button>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker #picker />\n</mat-form-field>\n<button matButton=\"elevated\" (click)=\"picker.open()\">Open</button>\n",
     styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -739,7 +739,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-api-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, MatButtonModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n<button matButton=\"elevated\" (click)=\"picker.open()\">Open</button>\n",
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker #picker />\n</mat-form-field>\n<button matButton=\"elevated\" (click)=\"picker.open()\">Open</button>\n",
       styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"]
     }]
   }]
@@ -763,7 +763,7 @@ class DatepickerCustomHeaderExample {
     selector: "datepicker-custom-header-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Custom calendar header</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker [calendarHeaderComponent]=\"exampleHeader\"></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Custom calendar header</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker [calendarHeaderComponent]=\"exampleHeader\" />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -830,7 +830,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-custom-header-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field>\n  <mat-label>Custom calendar header</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker [calendarHeaderComponent]=\"exampleHeader\"></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Custom calendar header</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker [calendarHeaderComponent]=\"exampleHeader\" />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -961,7 +961,7 @@ class DatepickerCustomIconExample {
     selector: "datepicker-custom-icon-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\">\n    <mat-icon matDatepickerToggleIcon>keyboard_arrow_down</mat-icon>\n  </mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\">\n    <mat-icon matDatepickerToggleIcon>keyboard_arrow_down</mat-icon>\n  </mat-datepicker-toggle>\n  <mat-datepicker #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -1041,7 +1041,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-custom-icon-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, MatIconModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\">\n    <mat-icon matDatepickerToggleIcon>keyboard_arrow_down</mat-icon>\n  </mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\">\n    <mat-icon matDatepickerToggleIcon>keyboard_arrow_down</mat-icon>\n  </mat-datepicker-toggle>\n  <mat-datepicker #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -1070,7 +1070,7 @@ class DatepickerDateClassExample {
     selector: "datepicker-date-class-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker [dateClass]=\"dateClass\" #picker></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker [dateClass]=\"dateClass\" #picker />\n</mat-form-field>\n",
     styles: ["button.example-custom-date-class {\n  background: orange;\n  border-radius: 100%;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -1140,7 +1140,7 @@ i0.ɵɵngDeclareClassMetadata({
       encapsulation: ViewEncapsulation.None,
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker [dateClass]=\"dateClass\" #picker></mat-datepicker>\n</mat-form-field>\n",
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker [dateClass]=\"dateClass\" #picker />\n</mat-form-field>\n",
       styles: ["button.example-custom-date-class {\n  background: orange;\n  border-radius: 100%;\n}\n"]
     }]
   }]
@@ -1163,7 +1163,7 @@ class DatepickerDisabledExample {
     selector: "datepicker-disabled-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<p>\n  <mat-form-field>\n    <mat-label>Completely disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp1\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp1\"></mat-datepicker-toggle>\n    <mat-datepicker #dp1></mat-datepicker>\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Popup disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp2\">\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp2\" disabled></mat-datepicker-toggle>\n    <mat-datepicker #dp2></mat-datepicker>\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Input disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp3\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp3\"></mat-datepicker-toggle>\n    <mat-datepicker #dp3 disabled=\"false\"></mat-datepicker>\n  </mat-form-field>\n</p>\n",
+    template: "<p>\n  <mat-form-field>\n    <mat-label>Completely disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp1\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp1\" />\n    <mat-datepicker #dp1 />\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Popup disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp2\">\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp2\" disabled />\n    <mat-datepicker #dp2 />\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Input disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp3\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp3\" />\n    <mat-datepicker #dp3 disabled=\"false\" />\n  </mat-form-field>\n</p>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -1230,7 +1230,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-disabled-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<p>\n  <mat-form-field>\n    <mat-label>Completely disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp1\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp1\"></mat-datepicker-toggle>\n    <mat-datepicker #dp1></mat-datepicker>\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Popup disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp2\">\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp2\" disabled></mat-datepicker-toggle>\n    <mat-datepicker #dp2></mat-datepicker>\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Input disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp3\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp3\"></mat-datepicker-toggle>\n    <mat-datepicker #dp3 disabled=\"false\"></mat-datepicker>\n  </mat-form-field>\n</p>\n"
+      template: "<p>\n  <mat-form-field>\n    <mat-label>Completely disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp1\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp1\" />\n    <mat-datepicker #dp1 />\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Popup disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp2\">\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp2\" disabled />\n    <mat-datepicker #dp2 />\n  </mat-form-field>\n</p>\n\n<p>\n  <mat-form-field>\n    <mat-label>Input disabled</mat-label>\n    <input matInput [matDatepicker]=\"dp3\" disabled>\n    <mat-hint>MM/DD/YYYY</mat-hint>\n    <mat-datepicker-toggle matIconSuffix [for]=\"dp3\" />\n    <mat-datepicker #dp3 disabled=\"false\" />\n  </mat-form-field>\n</p>\n"
     }]
   }]
 });
@@ -1258,7 +1258,7 @@ class DatepickerEventsExample {
     selector: "datepicker-events-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Input & change events</mat-label>\n  <input\n    matInput\n    [matDatepicker]=\"picker\"\n    (dateInput)=\"addEvent('input', $event)\"\n    (dateChange)=\"addEvent('change', $event)\"\n  />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n\n<div class=\"example-events\">\n  @for (e of events(); track e) {\n    <div>{{e}}</div>\n  }\n</div>\n",
+    template: "<mat-form-field>\n  <mat-label>Input & change events</mat-label>\n  <input\n    matInput\n    [matDatepicker]=\"picker\"\n    (dateInput)=\"addEvent('input', $event)\"\n    (dateChange)=\"addEvent('change', $event)\"\n  />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n\n<div class=\"example-events\">\n  @for (e of events(); track e) {\n    <div>{{e}}</div>\n  }\n</div>\n",
     styles: [".example-events {\n  height: 200px;\n  border: 1px solid #555;\n  overflow: auto;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -1326,7 +1326,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-events-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field>\n  <mat-label>Input & change events</mat-label>\n  <input\n    matInput\n    [matDatepicker]=\"picker\"\n    (dateInput)=\"addEvent('input', $event)\"\n    (dateChange)=\"addEvent('change', $event)\"\n  />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n\n<div class=\"example-events\">\n  @for (e of events(); track e) {\n    <div>{{e}}</div>\n  }\n</div>\n",
+      template: "<mat-form-field>\n  <mat-label>Input & change events</mat-label>\n  <input\n    matInput\n    [matDatepicker]=\"picker\"\n    (dateInput)=\"addEvent('input', $event)\"\n    (dateChange)=\"addEvent('change', $event)\"\n  />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n\n<div class=\"example-events\">\n  @for (e of events(); track e) {\n    <div>{{e}}</div>\n  }\n</div>\n",
       styles: [".example-events {\n  height: 200px;\n  border: 1px solid #555;\n  overflow: auto;\n}\n"]
     }]
   }]
@@ -1353,7 +1353,7 @@ class DatepickerFilterExample {
     selector: "datepicker-filter-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepickerFilter]=\"myFilter\" [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepickerFilter]=\"myFilter\" [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -1420,7 +1420,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-filter-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepickerFilter]=\"myFilter\" [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepickerFilter]=\"myFilter\" [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -1454,7 +1454,7 @@ class DatepickerFormatsExample {
     selector: "datepicker-formats-example",
     providers: [provideLuxonDateAdapter(MY_FORMATS$1)],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Verbose datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MMMM DD, YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Verbose datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MMMM DD, YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -1542,7 +1542,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-formats-example',
       providers: [provideLuxonDateAdapter(MY_FORMATS$1)],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, FormsModule, ReactiveFormsModule],
-      template: "<mat-form-field>\n  <mat-label>Verbose datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MMMM DD, YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Verbose datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MMMM DD, YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -1582,7 +1582,7 @@ class DatepickerHarnessExample {
     },
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<input matInput [matDatepicker]=\"picker\" [(ngModel)]=\"date\" [min]=\"minDate()\" />\n<mat-datepicker #picker></mat-datepicker>\n",
+    template: "<input matInput [matDatepicker]=\"picker\" [(ngModel)]=\"date\" [min]=\"minDate()\" />\n<mat-datepicker #picker />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatInputModule
@@ -1638,7 +1638,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-harness-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatInputModule, MatDatepickerModule, FormsModule],
-      template: "<input matInput [matDatepicker]=\"picker\" [(ngModel)]=\"date\" [min]=\"minDate()\" />\n<mat-datepicker #picker></mat-datepicker>\n"
+      template: "<input matInput [matDatepicker]=\"picker\" [(ngModel)]=\"date\" [min]=\"minDate()\" />\n<mat-datepicker #picker />\n"
     }]
   }],
   propDecorators: {
@@ -1688,7 +1688,7 @@ class DatepickerInlineCalendarExample {
     },
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-card class=\"demo-inline-calendar-card\">\n  <mat-calendar [(selected)]=\"selected\"></mat-calendar>\n</mat-card>\n<p>Selected date: {{selected()}}</p>\n",
+    template: "<mat-card class=\"demo-inline-calendar-card\">\n  <mat-calendar [(selected)]=\"selected\" />\n</mat-card>\n<p>Selected date: {{selected()}}</p>\n",
     styles: [".demo-inline-calendar-card {\n  width: 300px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -1723,7 +1723,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-inline-calendar-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatCardModule, MatDatepickerModule],
-      template: "<mat-card class=\"demo-inline-calendar-card\">\n  <mat-calendar [(selected)]=\"selected\"></mat-calendar>\n</mat-card>\n<p>Selected date: {{selected()}}</p>\n",
+      template: "<mat-card class=\"demo-inline-calendar-card\">\n  <mat-calendar [(selected)]=\"selected\" />\n</mat-card>\n<p>Selected date: {{selected()}}</p>\n",
       styles: [".demo-inline-calendar-card {\n  width: 300px;\n}\n"]
     }]
   }],
@@ -1789,7 +1789,7 @@ class DatepickerLocaleExample {
       useValue: 'ja-JP'
     }, provideLuxonDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Different locale</mat-label>\n  <input matInput [matDatepicker]=\"dp\" />\n  <mat-hint>{{dateFormatString()}}</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n<button matButton (click)=\"french()\">Dynamically switch to French</button>\n",
+    template: "<mat-form-field>\n  <mat-label>Different locale</mat-label>\n  <input matInput [matDatepicker]=\"dp\" />\n  <mat-hint>{{dateFormatString()}}</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n<button matButton (click)=\"french()\">Dynamically switch to French</button>\n",
     styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -1869,7 +1869,7 @@ i0.ɵɵngDeclareClassMetadata({
         useValue: 'ja-JP'
       }, provideLuxonDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, MatButtonModule],
-      template: "<mat-form-field>\n  <mat-label>Different locale</mat-label>\n  <input matInput [matDatepicker]=\"dp\" />\n  <mat-hint>{{dateFormatString()}}</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n<button matButton (click)=\"french()\">Dynamically switch to French</button>\n",
+      template: "<mat-form-field>\n  <mat-label>Different locale</mat-label>\n  <input matInput [matDatepicker]=\"dp\" />\n  <mat-hint>{{dateFormatString()}}</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n<button matButton (click)=\"french()\">Dynamically switch to French</button>\n",
       styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"]
     }]
   }]
@@ -1895,7 +1895,7 @@ class DatepickerMinMaxExample {
     selector: "datepicker-min-max-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [min]=\"minDate\" [max]=\"maxDate\" [matDatepicker]=\"picker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [min]=\"minDate\" [max]=\"maxDate\" [matDatepicker]=\"picker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -1962,7 +1962,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-min-max-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [min]=\"minDate\" [max]=\"maxDate\" [matDatepicker]=\"picker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [min]=\"minDate\" [max]=\"maxDate\" [matDatepicker]=\"picker\" />\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -1985,7 +1985,7 @@ class DatepickerLuxonExample {
     selector: "datepicker-luxon-example",
     providers: [provideLuxonDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Luxon datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Luxon datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -2073,7 +2073,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-luxon-example',
       providers: [provideLuxonDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, FormsModule, ReactiveFormsModule],
-      template: "<mat-form-field>\n  <mat-label>Luxon datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Luxon datepicker</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -2095,7 +2095,7 @@ class DatepickerOverviewExample {
     selector: "datepicker-overview-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n<!-- #docregion toggle -->\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n<!-- #enddocregion toggle -->\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n<!-- #docregion toggle -->\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n<!-- #enddocregion toggle -->\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -2162,7 +2162,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-overview-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n<!-- #docregion toggle -->\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker></mat-datepicker>\n<!-- #enddocregion toggle -->\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n<!-- #docregion toggle -->\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker />\n<!-- #enddocregion toggle -->\n</mat-form-field>\n"
     }]
   }]
 });
@@ -2185,7 +2185,7 @@ class DatepickerStartViewExample {
     selector: "datepicker-start-view-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker startView=\"year\" [startAt]=\"startDate\"></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker startView=\"year\" [startAt]=\"startDate\" />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -2252,7 +2252,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-start-view-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker #picker startView=\"year\" [startAt]=\"startDate\"></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field>\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker #picker startView=\"year\" [startAt]=\"startDate\" />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -2274,7 +2274,7 @@ class DatepickerTouchExample {
     selector: "datepicker-touch-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker touchUi #picker></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker touchUi #picker />\n</mat-form-field>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatFormFieldModule
@@ -2341,7 +2341,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-touch-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule],
-      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n  <mat-datepicker touchUi #picker></mat-datepicker>\n</mat-form-field>\n"
+      template: "<mat-form-field class=\"example-full-width\">\n  <mat-label>Choose a date</mat-label>\n  <input matInput [matDatepicker]=\"picker\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n  <mat-datepicker touchUi #picker />\n</mat-form-field>\n"
     }]
   }]
 });
@@ -2365,7 +2365,7 @@ class DatepickerValueExample {
     selector: "datepicker-value-example",
     providers: [provideNativeDateAdapter()],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Angular forms</mat-label>\n  <input matInput [matDatepicker]=\"picker1\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker1\"></mat-datepicker-toggle>\n  <mat-datepicker #picker1></mat-datepicker>\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Angular forms (w/ deserialization)</mat-label>\n  <input matInput [matDatepicker]=\"picker2\"\n         [formControl]=\"serializedDate\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker2\"></mat-datepicker-toggle>\n  <mat-datepicker #picker2></mat-datepicker>\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Value binding</mat-label>\n  <input matInput [matDatepicker]=\"picker3\" [value]=\"date.value\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker3\"></mat-datepicker-toggle>\n  <mat-datepicker #picker3></mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Angular forms</mat-label>\n  <input matInput [matDatepicker]=\"picker1\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker1\" />\n  <mat-datepicker #picker1 />\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Angular forms (w/ deserialization)</mat-label>\n  <input matInput [matDatepicker]=\"picker2\"\n         [formControl]=\"serializedDate\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker2\" />\n  <mat-datepicker #picker2 />\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Value binding</mat-label>\n  <input matInput [matDatepicker]=\"picker3\" [value]=\"date.value\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker3\" />\n  <mat-datepicker #picker3 />\n</mat-form-field>\n",
     styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -2454,7 +2454,7 @@ i0.ɵɵngDeclareClassMetadata({
       selector: 'datepicker-value-example',
       providers: [provideNativeDateAdapter()],
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, FormsModule, ReactiveFormsModule],
-      template: "<mat-form-field>\n  <mat-label>Angular forms</mat-label>\n  <input matInput [matDatepicker]=\"picker1\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker1\"></mat-datepicker-toggle>\n  <mat-datepicker #picker1></mat-datepicker>\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Angular forms (w/ deserialization)</mat-label>\n  <input matInput [matDatepicker]=\"picker2\"\n         [formControl]=\"serializedDate\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker2\"></mat-datepicker-toggle>\n  <mat-datepicker #picker2></mat-datepicker>\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Value binding</mat-label>\n  <input matInput [matDatepicker]=\"picker3\" [value]=\"date.value\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker3\"></mat-datepicker-toggle>\n  <mat-datepicker #picker3></mat-datepicker>\n</mat-form-field>\n",
+      template: "<mat-form-field>\n  <mat-label>Angular forms</mat-label>\n  <input matInput [matDatepicker]=\"picker1\" [formControl]=\"date\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker1\" />\n  <mat-datepicker #picker1 />\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Angular forms (w/ deserialization)</mat-label>\n  <input matInput [matDatepicker]=\"picker2\"\n         [formControl]=\"serializedDate\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker2\" />\n  <mat-datepicker #picker2 />\n</mat-form-field>\n\n<mat-form-field>\n  <mat-label>Value binding</mat-label>\n  <input matInput [matDatepicker]=\"picker3\" [value]=\"date.value\">\n  <mat-hint>MM/DD/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"picker3\" />\n  <mat-datepicker #picker3 />\n</mat-form-field>\n",
       styles: ["mat-form-field {\n  margin-right: 12px;\n}\n"]
     }]
   }]
@@ -2497,7 +2497,7 @@ class DatepickerViewsSelectionExample {
     selector: "datepicker-views-selection-example",
     providers: [provideLuxonDateAdapter(MY_FORMATS)],
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Month and Year</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp\n                  startView=\"multi-year\"\n                  (monthSelected)=\"setMonthAndYear($event, dp)\"\n                  panelClass=\"example-month-picker\">\n  </mat-datepicker>\n</mat-form-field>\n",
+    template: "<mat-form-field>\n  <mat-label>Month and Year</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp\n                  startView=\"multi-year\"\n                  (monthSelected)=\"setMonthAndYear($event, dp)\"\n                  panelClass=\"example-month-picker\" />\n</mat-form-field>\n",
     styles: [".example-month-picker .mat-calendar-period-button {\n  pointer-events: none;\n}\n\n.example-month-picker .mat-calendar-arrow {\n  display: none;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -2588,7 +2588,7 @@ i0.ɵɵngDeclareClassMetadata({
       providers: [provideLuxonDateAdapter(MY_FORMATS)],
       encapsulation: ViewEncapsulation.None,
       imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, FormsModule, ReactiveFormsModule],
-      template: "<mat-form-field>\n  <mat-label>Month and Year</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\"></mat-datepicker-toggle>\n  <mat-datepicker #dp\n                  startView=\"multi-year\"\n                  (monthSelected)=\"setMonthAndYear($event, dp)\"\n                  panelClass=\"example-month-picker\">\n  </mat-datepicker>\n</mat-form-field>\n",
+      template: "<mat-form-field>\n  <mat-label>Month and Year</mat-label>\n  <input matInput [matDatepicker]=\"dp\" [formControl]=\"date\">\n  <mat-hint>MM/YYYY</mat-hint>\n  <mat-datepicker-toggle matIconSuffix [for]=\"dp\" />\n  <mat-datepicker #dp\n                  startView=\"multi-year\"\n                  (monthSelected)=\"setMonthAndYear($event, dp)\"\n                  panelClass=\"example-month-picker\" />\n</mat-form-field>\n",
       styles: [".example-month-picker .mat-calendar-period-button {\n  pointer-events: none;\n}\n\n.example-month-picker .mat-calendar-arrow {\n  display: none;\n}\n"]
     }]
   }]
@@ -2703,7 +2703,7 @@ class DatepickerDialogExampleDialog {
       useValue: MAT_NATIVE_DATE_FORMATS
     }],
     ngImport: i0,
-    template: "<h2 mat-dialog-title>Datepicker in a Dialog</h2>\n<mat-dialog-content>\n  <mat-form-field subscriptSizing=\"dynamic\">\n    <mat-label>Select a date</mat-label>\n    <input matInput [matDatepicker]=\"picker\" [formControl]=\"date\">\n    <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n    <mat-datepicker #picker></mat-datepicker>\n  </mat-form-field>\n</mat-dialog-content>\n<mat-dialog-actions align=\"end\">\n  <button matButton mat-dialog-close>CANCEL</button>\n  <button matButton [mat-dialog-close]=\"date.value\" cdkFocusInitial>OK</button>\n</mat-dialog-actions>\n",
+    template: "<h2 mat-dialog-title>Datepicker in a Dialog</h2>\n<mat-dialog-content>\n  <mat-form-field subscriptSizing=\"dynamic\">\n    <mat-label>Select a date</mat-label>\n    <input matInput [matDatepicker]=\"picker\" [formControl]=\"date\">\n    <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n    <mat-datepicker #picker />\n  </mat-form-field>\n</mat-dialog-content>\n<mat-dialog-actions align=\"end\">\n  <button matButton mat-dialog-close>CANCEL</button>\n  <button matButton [mat-dialog-close]=\"date.value\" cdkFocusInitial>OK</button>\n</mat-dialog-actions>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatDatepickerModule
@@ -2819,7 +2819,7 @@ i0.ɵɵngDeclareClassMetadata({
         provide: MAT_DATE_FORMATS,
         useValue: MAT_NATIVE_DATE_FORMATS
       }],
-      template: "<h2 mat-dialog-title>Datepicker in a Dialog</h2>\n<mat-dialog-content>\n  <mat-form-field subscriptSizing=\"dynamic\">\n    <mat-label>Select a date</mat-label>\n    <input matInput [matDatepicker]=\"picker\" [formControl]=\"date\">\n    <mat-datepicker-toggle matIconSuffix [for]=\"picker\"></mat-datepicker-toggle>\n    <mat-datepicker #picker></mat-datepicker>\n  </mat-form-field>\n</mat-dialog-content>\n<mat-dialog-actions align=\"end\">\n  <button matButton mat-dialog-close>CANCEL</button>\n  <button matButton [mat-dialog-close]=\"date.value\" cdkFocusInitial>OK</button>\n</mat-dialog-actions>\n"
+      template: "<h2 mat-dialog-title>Datepicker in a Dialog</h2>\n<mat-dialog-content>\n  <mat-form-field subscriptSizing=\"dynamic\">\n    <mat-label>Select a date</mat-label>\n    <input matInput [matDatepicker]=\"picker\" [formControl]=\"date\">\n    <mat-datepicker-toggle matIconSuffix [for]=\"picker\" />\n    <mat-datepicker #picker />\n  </mat-form-field>\n</mat-dialog-content>\n<mat-dialog-actions align=\"end\">\n  <button matButton mat-dialog-close>CANCEL</button>\n  <button matButton [mat-dialog-close]=\"date.value\" cdkFocusInitial>OK</button>\n</mat-dialog-actions>\n"
     }]
   }],
   ctorParameters: () => []
