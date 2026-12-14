@@ -91,7 +91,7 @@ class ListSectionsExample {
     isStandalone: true,
     selector: "list-sections-example",
     ngImport: i0,
-    template: "<mat-list>\n  <div mat-subheader>Folders</div>\n  @for (folder of folders; track folder) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>folder</mat-icon>\n      <div matListItemTitle>{{folder.name}}</div>\n      <div matListItemLine>{{folder.updated | date}}</div>\n    </mat-list-item>\n  }\n  <mat-divider></mat-divider>\n  <div mat-subheader>Notes</div>\n  @for (note of notes; track note) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>note</mat-icon>\n      <div matListItemTitle>{{note.name}}</div>\n      <div matListItemLine>{{note.updated | date}}</div>\n    </mat-list-item>\n  }\n</mat-list>\n",
+    template: "<mat-list>\n  <div mat-subheader>Folders</div>\n  @for (folder of folders; track folder) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>folder</mat-icon>\n      <div matListItemTitle>{{folder.name}}</div>\n      <div matListItemLine>{{folder.updated | date}}</div>\n    </mat-list-item>\n  }\n  <mat-divider />\n  <div mat-subheader>Notes</div>\n  @for (note of notes; track note) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>note</mat-icon>\n      <div matListItemTitle>{{note.name}}</div>\n      <div matListItemLine>{{note.updated | date}}</div>\n    </mat-list-item>\n  }\n</mat-list>\n",
     styles: [".mat-mdc-list-item-icon {\n  color: rgba(0, 0, 0, 0.54);\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -157,7 +157,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'list-sections-example',
       imports: [MatListModule, MatIconModule, MatDividerModule, DatePipe],
-      template: "<mat-list>\n  <div mat-subheader>Folders</div>\n  @for (folder of folders; track folder) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>folder</mat-icon>\n      <div matListItemTitle>{{folder.name}}</div>\n      <div matListItemLine>{{folder.updated | date}}</div>\n    </mat-list-item>\n  }\n  <mat-divider></mat-divider>\n  <div mat-subheader>Notes</div>\n  @for (note of notes; track note) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>note</mat-icon>\n      <div matListItemTitle>{{note.name}}</div>\n      <div matListItemLine>{{note.updated | date}}</div>\n    </mat-list-item>\n  }\n</mat-list>\n",
+      template: "<mat-list>\n  <div mat-subheader>Folders</div>\n  @for (folder of folders; track folder) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>folder</mat-icon>\n      <div matListItemTitle>{{folder.name}}</div>\n      <div matListItemLine>{{folder.updated | date}}</div>\n    </mat-list-item>\n  }\n  <mat-divider />\n  <div mat-subheader>Notes</div>\n  @for (note of notes; track note) {\n    <mat-list-item>\n      <mat-icon matListItemIcon>note</mat-icon>\n      <div matListItemTitle>{{note.name}}</div>\n      <div matListItemLine>{{note.updated | date}}</div>\n    </mat-list-item>\n  }\n</mat-list>\n",
       styles: [".mat-mdc-list-item-icon {\n  color: rgba(0, 0, 0, 0.54);\n}\n"]
     }]
   }]

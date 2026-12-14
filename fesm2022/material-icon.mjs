@@ -20,7 +20,7 @@ class IconOverviewExample {
     isStandalone: true,
     selector: "icon-overview-example",
     ngImport: i0,
-    template: "<mat-icon aria-hidden=\"false\" aria-label=\"Example home icon\" fontIcon=\"home\"></mat-icon>\n",
+    template: "<mat-icon aria-hidden=\"false\" aria-label=\"Example home icon\" fontIcon=\"home\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatIconModule
@@ -43,7 +43,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'icon-overview-example',
       imports: [MatIconModule],
-      template: "<mat-icon aria-hidden=\"false\" aria-label=\"Example home icon\" fontIcon=\"home\"></mat-icon>\n"
+      template: "<mat-icon aria-hidden=\"false\" aria-label=\"Example home icon\" fontIcon=\"home\" />\n"
     }]
   }]
 });
@@ -75,7 +75,7 @@ class IconSvgExample {
     isStandalone: true,
     selector: "icon-svg-example",
     ngImport: i0,
-    template: "<mat-icon svgIcon=\"thumbs-up\" aria-hidden=\"false\" aria-label=\"Example thumbs up SVG icon\"></mat-icon>\n",
+    template: "<mat-icon svgIcon=\"thumbs-up\" aria-hidden=\"false\" aria-label=\"Example thumbs up SVG icon\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatIconModule
@@ -98,7 +98,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'icon-svg-example',
       imports: [MatIconModule],
-      template: "<mat-icon svgIcon=\"thumbs-up\" aria-hidden=\"false\" aria-label=\"Example thumbs up SVG icon\"></mat-icon>\n"
+      template: "<mat-icon svgIcon=\"thumbs-up\" aria-hidden=\"false\" aria-label=\"Example thumbs up SVG icon\" />\n"
     }]
   }],
   ctorParameters: () => []
@@ -120,7 +120,7 @@ class IconHarnessExample {
     isStandalone: true,
     selector: "icon-harness-example",
     ngImport: i0,
-    template: "<mat-icon fontSet=\"fontIcons\" fontIcon=\"fontIcon\"></mat-icon>\n<mat-icon svgIcon=\"svgIcons:svgIcon\"></mat-icon>\n<mat-icon inline>ligature_icon</mat-icon>\n<mat-icon fontIcon=\"ligature_icon_by_attribute\"></mat-icon>\n",
+    template: "<mat-icon fontSet=\"fontIcons\" fontIcon=\"fontIcon\" />\n<mat-icon svgIcon=\"svgIcons:svgIcon\" />\n<mat-icon inline>ligature_icon</mat-icon>\n<mat-icon fontIcon=\"ligature_icon_by_attribute\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatIconModule
@@ -143,7 +143,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'icon-harness-example',
       imports: [MatIconModule],
-      template: "<mat-icon fontSet=\"fontIcons\" fontIcon=\"fontIcon\"></mat-icon>\n<mat-icon svgIcon=\"svgIcons:svgIcon\"></mat-icon>\n<mat-icon inline>ligature_icon</mat-icon>\n<mat-icon fontIcon=\"ligature_icon_by_attribute\"></mat-icon>\n"
+      template: "<mat-icon fontSet=\"fontIcons\" fontIcon=\"fontIcon\" />\n<mat-icon svgIcon=\"svgIcons:svgIcon\" />\n<mat-icon inline>ligature_icon</mat-icon>\n<mat-icon fontIcon=\"ligature_icon_by_attribute\" />\n"
     }]
   }]
 });

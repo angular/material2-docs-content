@@ -20,7 +20,7 @@ class DividerOverviewExample {
     isStandalone: true,
     selector: "divider-overview-example",
     ngImport: i0,
-    template: "<mat-list>\n  <mat-list-item>Item 1</mat-list-item>\n  <mat-divider></mat-divider>\n  <mat-list-item>Item 2</mat-list-item>\n  <mat-divider></mat-divider>\n  <mat-list-item>Item 3</mat-list-item>\n</mat-list>\n",
+    template: "<mat-list>\n  <mat-list-item>Item 1</mat-list-item>\n  <mat-divider />\n  <mat-list-item>Item 2</mat-list-item>\n  <mat-divider />\n  <mat-list-item>Item 3</mat-list-item>\n</mat-list>\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatListModule
@@ -56,7 +56,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'divider-overview-example',
       imports: [MatListModule, MatDividerModule],
-      template: "<mat-list>\n  <mat-list-item>Item 1</mat-list-item>\n  <mat-divider></mat-divider>\n  <mat-list-item>Item 2</mat-list-item>\n  <mat-divider></mat-divider>\n  <mat-list-item>Item 3</mat-list-item>\n</mat-list>\n"
+      template: "<mat-list>\n  <mat-list-item>Item 1</mat-list-item>\n  <mat-divider />\n  <mat-list-item>Item 2</mat-list-item>\n  <mat-divider />\n  <mat-list-item>Item 3</mat-list-item>\n</mat-list>\n"
     }]
   }]
 });
@@ -77,7 +77,7 @@ class DividerHarnessExample {
     isStandalone: true,
     selector: "divider-harness-example",
     ngImport: i0,
-    template: "<mat-divider></mat-divider>\n<mat-divider inset vertical></mat-divider>\n",
+    template: "<mat-divider />\n<mat-divider inset vertical />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatDividerModule
@@ -99,7 +99,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'divider-harness-example',
       imports: [MatDividerModule],
-      template: "<mat-divider></mat-divider>\n<mat-divider inset vertical></mat-divider>\n"
+      template: "<mat-divider />\n<mat-divider inset vertical />\n"
     }]
   }]
 });

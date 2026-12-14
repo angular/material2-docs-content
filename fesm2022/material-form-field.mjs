@@ -122,7 +122,7 @@ class FormFieldCustomControlExample {
     isStandalone: true,
     selector: "form-field-custom-control-example",
     ngImport: i0,
-    template: "<mat-form-field>\n  <mat-label>Phone number</mat-label>\n  <example-tel-input [formField]=\"form.tel\"></example-tel-input>\n  <mat-icon matSuffix>phone</mat-icon>\n  <mat-hint>Include area code</mat-hint>\n</mat-form-field>\n<p>Entered value: {{form.tel().value() | json}}</p>\n",
+    template: "<mat-form-field>\n  <mat-label>Phone number</mat-label>\n  <example-tel-input [formField]=\"form.tel\" />\n  <mat-icon matSuffix>phone</mat-icon>\n  <mat-hint>Include area code</mat-hint>\n</mat-form-field>\n<p>Entered value: {{form.tel().value() | json}}</p>\n",
     dependencies: [{
       kind: "directive",
       type: i0.forwardRef(() => FormField),
@@ -178,7 +178,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'form-field-custom-control-example',
       imports: [FormField, MatFormField, MatHint, MatLabel, forwardRef(() => MyTelInput), MatIcon, JsonPipe, MatSuffix],
-      template: "<mat-form-field>\n  <mat-label>Phone number</mat-label>\n  <example-tel-input [formField]=\"form.tel\"></example-tel-input>\n  <mat-icon matSuffix>phone</mat-icon>\n  <mat-hint>Include area code</mat-hint>\n</mat-form-field>\n<p>Entered value: {{form.tel().value() | json}}</p>\n"
+      template: "<mat-form-field>\n  <mat-label>Phone number</mat-label>\n  <example-tel-input [formField]=\"form.tel\" />\n  <mat-icon matSuffix>phone</mat-icon>\n  <mat-hint>Include area code</mat-hint>\n</mat-form-field>\n<p>Entered value: {{form.tel().value() | json}}</p>\n"
     }]
   }]
 });

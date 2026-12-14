@@ -67,7 +67,7 @@ class PaginatorConfigurableExample {
     isStandalone: true,
     selector: "paginator-configurable-example",
     ngImport: i0,
-    template: "<div class=\"demo-options\">\n  <mat-form-field>\n    <mat-label>Length</mat-label>\n    <input matInput placeholder=\"Length\" type=\"number\" [(ngModel)]=\"length\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size</mat-label>\n    <input matInput placeholder=\"Page Size\" type=\"number\" [(ngModel)]=\"pageSize\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Index</mat-label>\n    <input matInput placeholder=\"Page Index\" type=\"number\" [(ngModel)]=\"pageIndex\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size Options</mat-label>\n    <input matInput [ngModel]=\"pageSizeOptions()\" (ngModelChange)=\"setPageSizeOptions($event)\"\n           [ngModelOptions]=\"{updateOn: 'blur'}\" placeholder=\"Ex. 10,25,50\">\n  </mat-form-field>\n\n  <div class=\"demo-toggles\">\n    <mat-slide-toggle [(ngModel)]=\"hidePageSize\">Hide page size</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showPageSizeOptions\">Show multiple page size options</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showFirstLastButtons\">Show first/last buttons</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"disabled\">Disabled</mat-slide-toggle>\n  </div>\n</div>\n\n<mat-paginator #paginator\n               class=\"demo-paginator\"\n               (page)=\"handlePageEvent($event)\"\n               [length]=\"length()\"\n               [pageSize]=\"pageSize()\"\n               [disabled]=\"disabled()\"\n               [showFirstLastButtons]=\"showFirstLastButtons()\"\n               [pageSizeOptions]=\"showPageSizeOptions() ? pageSizeOptions() : []\"\n               [hidePageSize]=\"hidePageSize()\"\n               [pageIndex]=\"pageIndex()\"\n               aria-label=\"Select page\">\n</mat-paginator>\n\n<div class=\"demo-data\">\n  <div> Output event: {{(pageEvent() | json) || 'No events dispatched yet'}} </div>\n  <div> getNumberOfPages: {{paginator.getNumberOfPages()}} </div>\n</div>\n",
+    template: "<div class=\"demo-options\">\n  <mat-form-field>\n    <mat-label>Length</mat-label>\n    <input matInput placeholder=\"Length\" type=\"number\" [(ngModel)]=\"length\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size</mat-label>\n    <input matInput placeholder=\"Page Size\" type=\"number\" [(ngModel)]=\"pageSize\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Index</mat-label>\n    <input matInput placeholder=\"Page Index\" type=\"number\" [(ngModel)]=\"pageIndex\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size Options</mat-label>\n    <input matInput [ngModel]=\"pageSizeOptions()\" (ngModelChange)=\"setPageSizeOptions($event)\"\n           [ngModelOptions]=\"{updateOn: 'blur'}\" placeholder=\"Ex. 10,25,50\">\n  </mat-form-field>\n\n  <div class=\"demo-toggles\">\n    <mat-slide-toggle [(ngModel)]=\"hidePageSize\">Hide page size</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showPageSizeOptions\">Show multiple page size options</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showFirstLastButtons\">Show first/last buttons</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"disabled\">Disabled</mat-slide-toggle>\n  </div>\n</div>\n\n<mat-paginator #paginator\n               class=\"demo-paginator\"\n               (page)=\"handlePageEvent($event)\"\n               [length]=\"length()\"\n               [pageSize]=\"pageSize()\"\n               [disabled]=\"disabled()\"\n               [showFirstLastButtons]=\"showFirstLastButtons()\"\n               [pageSizeOptions]=\"showPageSizeOptions() ? pageSizeOptions() : []\"\n               [hidePageSize]=\"hidePageSize()\"\n               [pageIndex]=\"pageIndex()\"\n               aria-label=\"Select page\" />\n\n<div class=\"demo-data\">\n  <div> Output event: {{(pageEvent() | json) || 'No events dispatched yet'}} </div>\n  <div> getNumberOfPages: {{paginator.getNumberOfPages()}} </div>\n</div>\n",
     styles: [".demo-toggles {\n  display: flex;\n  flex-direction: column;\n}\n\n.demo-toggles * {\n  margin-bottom: 16px;\n}\n\n.demo-options {\n  display: flex;\n  flex-direction: column;\n  width: 600px;\n}\n\n.demo-data * {\n  margin: 16px 0;\n}\n\n.demo-paginator {\n  width: 600px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -150,7 +150,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'paginator-configurable-example',
       imports: [MatFormFieldModule, MatInputModule, FormsModule, MatSlideToggleModule, MatPaginatorModule, JsonPipe],
-      template: "<div class=\"demo-options\">\n  <mat-form-field>\n    <mat-label>Length</mat-label>\n    <input matInput placeholder=\"Length\" type=\"number\" [(ngModel)]=\"length\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size</mat-label>\n    <input matInput placeholder=\"Page Size\" type=\"number\" [(ngModel)]=\"pageSize\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Index</mat-label>\n    <input matInput placeholder=\"Page Index\" type=\"number\" [(ngModel)]=\"pageIndex\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size Options</mat-label>\n    <input matInput [ngModel]=\"pageSizeOptions()\" (ngModelChange)=\"setPageSizeOptions($event)\"\n           [ngModelOptions]=\"{updateOn: 'blur'}\" placeholder=\"Ex. 10,25,50\">\n  </mat-form-field>\n\n  <div class=\"demo-toggles\">\n    <mat-slide-toggle [(ngModel)]=\"hidePageSize\">Hide page size</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showPageSizeOptions\">Show multiple page size options</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showFirstLastButtons\">Show first/last buttons</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"disabled\">Disabled</mat-slide-toggle>\n  </div>\n</div>\n\n<mat-paginator #paginator\n               class=\"demo-paginator\"\n               (page)=\"handlePageEvent($event)\"\n               [length]=\"length()\"\n               [pageSize]=\"pageSize()\"\n               [disabled]=\"disabled()\"\n               [showFirstLastButtons]=\"showFirstLastButtons()\"\n               [pageSizeOptions]=\"showPageSizeOptions() ? pageSizeOptions() : []\"\n               [hidePageSize]=\"hidePageSize()\"\n               [pageIndex]=\"pageIndex()\"\n               aria-label=\"Select page\">\n</mat-paginator>\n\n<div class=\"demo-data\">\n  <div> Output event: {{(pageEvent() | json) || 'No events dispatched yet'}} </div>\n  <div> getNumberOfPages: {{paginator.getNumberOfPages()}} </div>\n</div>\n",
+      template: "<div class=\"demo-options\">\n  <mat-form-field>\n    <mat-label>Length</mat-label>\n    <input matInput placeholder=\"Length\" type=\"number\" [(ngModel)]=\"length\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size</mat-label>\n    <input matInput placeholder=\"Page Size\" type=\"number\" [(ngModel)]=\"pageSize\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Index</mat-label>\n    <input matInput placeholder=\"Page Index\" type=\"number\" [(ngModel)]=\"pageIndex\">\n  </mat-form-field>\n\n  <mat-form-field>\n    <mat-label>Page Size Options</mat-label>\n    <input matInput [ngModel]=\"pageSizeOptions()\" (ngModelChange)=\"setPageSizeOptions($event)\"\n           [ngModelOptions]=\"{updateOn: 'blur'}\" placeholder=\"Ex. 10,25,50\">\n  </mat-form-field>\n\n  <div class=\"demo-toggles\">\n    <mat-slide-toggle [(ngModel)]=\"hidePageSize\">Hide page size</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showPageSizeOptions\">Show multiple page size options</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"showFirstLastButtons\">Show first/last buttons</mat-slide-toggle>\n    <mat-slide-toggle [(ngModel)]=\"disabled\">Disabled</mat-slide-toggle>\n  </div>\n</div>\n\n<mat-paginator #paginator\n               class=\"demo-paginator\"\n               (page)=\"handlePageEvent($event)\"\n               [length]=\"length()\"\n               [pageSize]=\"pageSize()\"\n               [disabled]=\"disabled()\"\n               [showFirstLastButtons]=\"showFirstLastButtons()\"\n               [pageSizeOptions]=\"showPageSizeOptions() ? pageSizeOptions() : []\"\n               [hidePageSize]=\"hidePageSize()\"\n               [pageIndex]=\"pageIndex()\"\n               aria-label=\"Select page\" />\n\n<div class=\"demo-data\">\n  <div> Output event: {{(pageEvent() | json) || 'No events dispatched yet'}} </div>\n  <div> getNumberOfPages: {{paginator.getNumberOfPages()}} </div>\n</div>\n",
       styles: [".demo-toggles {\n  display: flex;\n  flex-direction: column;\n}\n\n.demo-toggles * {\n  margin-bottom: 16px;\n}\n\n.demo-options {\n  display: flex;\n  flex-direction: column;\n  width: 600px;\n}\n\n.demo-data * {\n  margin: 16px 0;\n}\n\n.demo-paginator {\n  width: 600px;\n}\n"]
     }]
   }]
@@ -172,7 +172,7 @@ class PaginatorOverviewExample {
     isStandalone: true,
     selector: "paginator-overview-example",
     ngImport: i0,
-    template: "<mat-paginator [length]=\"100\"\n              [pageSize]=\"10\"\n              [pageSizeOptions]=\"[5, 10, 25, 100]\"\n              aria-label=\"Select page\">\n</mat-paginator>\n",
+    template: "<mat-paginator [length]=\"100\"\n              [pageSize]=\"10\"\n              [pageSizeOptions]=\"[5, 10, 25, 100]\"\n              aria-label=\"Select page\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatPaginatorModule
@@ -196,7 +196,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'paginator-overview-example',
       imports: [MatPaginatorModule],
-      template: "<mat-paginator [length]=\"100\"\n              [pageSize]=\"10\"\n              [pageSizeOptions]=\"[5, 10, 25, 100]\"\n              aria-label=\"Select page\">\n</mat-paginator>\n"
+      template: "<mat-paginator [length]=\"100\"\n              [pageSize]=\"10\"\n              [pageSizeOptions]=\"[5, 10, 25, 100]\"\n              aria-label=\"Select page\" />\n"
     }]
   }]
 });
@@ -237,7 +237,7 @@ class PaginatorHarnessExample {
     isStandalone: true,
     selector: "paginator-harness-example",
     ngImport: i0,
-    template: "<mat-paginator\n    (page)=\"handlePageEvent($event)\"\n    [length]=\"length()\"\n    [pageSize]=\"pageSize()\"\n    [showFirstLastButtons]=\"showFirstLastButtons()\"\n    [pageSizeOptions]=\"pageSizeOptions()\"\n    [pageIndex]=\"pageIndex()\"\n    aria-label=\"Select page\">\n</mat-paginator>\n",
+    template: "<mat-paginator (page)=\"handlePageEvent($event)\"\n    [length]=\"length()\"\n    [pageSize]=\"pageSize()\"\n    [showFirstLastButtons]=\"showFirstLastButtons()\"\n    [pageSizeOptions]=\"pageSizeOptions()\"\n    [pageIndex]=\"pageIndex()\"\n    aria-label=\"Select page\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatPaginatorModule
@@ -261,7 +261,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'paginator-harness-example',
       imports: [MatPaginatorModule],
-      template: "<mat-paginator\n    (page)=\"handlePageEvent($event)\"\n    [length]=\"length()\"\n    [pageSize]=\"pageSize()\"\n    [showFirstLastButtons]=\"showFirstLastButtons()\"\n    [pageSizeOptions]=\"pageSizeOptions()\"\n    [pageIndex]=\"pageIndex()\"\n    aria-label=\"Select page\">\n</mat-paginator>\n"
+      template: "<mat-paginator (page)=\"handlePageEvent($event)\"\n    [length]=\"length()\"\n    [pageSize]=\"pageSize()\"\n    [showFirstLastButtons]=\"showFirstLastButtons()\"\n    [pageSizeOptions]=\"pageSizeOptions()\"\n    [pageIndex]=\"pageIndex()\"\n    aria-label=\"Select page\" />\n"
     }]
   }]
 });
@@ -328,7 +328,7 @@ class PaginatorIntlExample {
       useClass: MyCustomPaginatorIntl
     }],
     ngImport: i0,
-    template: "<mat-paginator [length]=\"200\" [pageSizeOptions]=\"[10, 50, 100]\" aria-label=\"Select page\">\n</mat-paginator>\n",
+    template: "<mat-paginator [length]=\"200\" [pageSizeOptions]=\"[10, 50, 100]\" aria-label=\"Select page\" />\n",
     dependencies: [{
       kind: "ngmodule",
       type: MatPaginatorModule
@@ -356,7 +356,7 @@ i0.ɵɵngDeclareClassMetadata({
         provide: MatPaginatorIntl,
         useClass: MyCustomPaginatorIntl
       }],
-      template: "<mat-paginator [length]=\"200\" [pageSizeOptions]=\"[10, 50, 100]\" aria-label=\"Select page\">\n</mat-paginator>\n"
+      template: "<mat-paginator [length]=\"200\" [pageSizeOptions]=\"[10, 50, 100]\" aria-label=\"Select page\" />\n"
     }]
   }]
 });

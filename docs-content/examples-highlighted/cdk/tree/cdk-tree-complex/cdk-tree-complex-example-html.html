@@ -1,5 +1,5 @@
 @if (areRootsLoading | async) {
-  <span class="hljs-tag">&lt;<span class="hljs-name">mat-spinner</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-spinner</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">mat-spinner</span> /&gt;</span>
 } @else {
   <span class="hljs-tag">&lt;<span class="hljs-name">cdk-tree</span>
       #<span class="hljs-attr">tree</span>
@@ -15,7 +15,7 @@
         (<span class="hljs-attr">expandedChange</span>)=<span class="hljs-string">&quot;onExpand(node, $event)&quot;</span>&gt;</span>
       <span class="hljs-comment">&lt;!-- Spinner when node is loading children; this replaces the expand button. --&gt;</span>
       @if (node.areChildrenLoading()) {
-        <span class="hljs-tag">&lt;<span class="hljs-name">mat-spinner</span> <span class="hljs-attr">diameter</span>=<span class="hljs-string">&quot;48&quot;</span> <span class="hljs-attr">mode</span>=<span class="hljs-string">&quot;indeterminate&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">mat-spinner</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">mat-spinner</span> <span class="hljs-attr">diameter</span>=<span class="hljs-string">&quot;48&quot;</span> <span class="hljs-attr">mode</span>=<span class="hljs-string">&quot;indeterminate&quot;</span> /&gt;</span>
       }
 
       @if (!node.areChildrenLoading() &amp;&amp; node.isExpandable()) {

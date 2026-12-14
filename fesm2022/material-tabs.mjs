@@ -905,7 +905,7 @@ class TabNavBarBasicExample {
     isStandalone: true,
     selector: "tab-nav-bar-basic-example",
     ngImport: i0,
-    template: "<!-- #docregion mat-tab-nav -->\n<nav mat-tab-nav-bar [tabPanel]=\"tabPanel\">\n  @for (link of links(); track link) {\n    <a mat-tab-link\n      (click)=\"activeLink.set(link)\"\n      [active]=\"activeLink() == link\"> {{link}} </a>\n  }\n  <a mat-tab-link disabled>Disabled Link</a>\n</nav>\n<mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>\n<!-- #enddocregion mat-tab-nav -->\n\n<button matButton=\"elevated\" class=\"example-action-button\" (click)=\"addLink()\">\n  Add link\n</button>\n",
+    template: "<!-- #docregion mat-tab-nav -->\n<nav mat-tab-nav-bar [tabPanel]=\"tabPanel\">\n  @for (link of links(); track link) {\n    <a mat-tab-link\n      (click)=\"activeLink.set(link)\"\n      [active]=\"activeLink() == link\"> {{link}} </a>\n  }\n  <a mat-tab-link disabled>Disabled Link</a>\n</nav>\n<mat-tab-nav-panel #tabPanel />\n<!-- #enddocregion mat-tab-nav -->\n\n<button matButton=\"elevated\" class=\"example-action-button\" (click)=\"addLink()\">\n  Add link\n</button>\n",
     styles: [".example-action-button {\n  margin-top: 8px;\n  margin-right: 8px;\n}\n"],
     dependencies: [{
       kind: "ngmodule",
@@ -950,7 +950,7 @@ i0.ɵɵngDeclareClassMetadata({
     args: [{
       selector: 'tab-nav-bar-basic-example',
       imports: [MatTabsModule, MatButtonModule],
-      template: "<!-- #docregion mat-tab-nav -->\n<nav mat-tab-nav-bar [tabPanel]=\"tabPanel\">\n  @for (link of links(); track link) {\n    <a mat-tab-link\n      (click)=\"activeLink.set(link)\"\n      [active]=\"activeLink() == link\"> {{link}} </a>\n  }\n  <a mat-tab-link disabled>Disabled Link</a>\n</nav>\n<mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>\n<!-- #enddocregion mat-tab-nav -->\n\n<button matButton=\"elevated\" class=\"example-action-button\" (click)=\"addLink()\">\n  Add link\n</button>\n",
+      template: "<!-- #docregion mat-tab-nav -->\n<nav mat-tab-nav-bar [tabPanel]=\"tabPanel\">\n  @for (link of links(); track link) {\n    <a mat-tab-link\n      (click)=\"activeLink.set(link)\"\n      [active]=\"activeLink() == link\"> {{link}} </a>\n  }\n  <a mat-tab-link disabled>Disabled Link</a>\n</nav>\n<mat-tab-nav-panel #tabPanel />\n<!-- #enddocregion mat-tab-nav -->\n\n<button matButton=\"elevated\" class=\"example-action-button\" (click)=\"addLink()\">\n  Add link\n</button>\n",
       styles: [".example-action-button {\n  margin-top: 8px;\n  margin-right: 8px;\n}\n"]
     }]
   }]
