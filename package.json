@@ -1,6 +1,6 @@
 {
   "name": "@angular/components-examples",
-  "version": "22.3.3+sha-a5c6169",
+  "version": "22.3.3+sha-a762c6a",
   "description": "Angular Components Examples",
   "private": true,
   "repository": {
@@ -259,15 +259,15 @@
   },
   "homepage": "https://github.com/angular/components#readme",
   "peerDependencies": {
-    "@angular/aria": "22.3.3+sha-a5c6169",
-    "@angular/cdk": "22.3.3+sha-a5c6169",
-    "@angular/cdk-experimental": "22.3.3+sha-a5c6169",
+    "@angular/aria": "22.3.3+sha-a762c6a",
+    "@angular/cdk": "22.3.3+sha-a762c6a",
+    "@angular/cdk-experimental": "22.3.3+sha-a762c6a",
     "@angular/core": "^22.0.0 || ^23.0.0",
     "@angular/common": "^22.0.0 || ^23.0.0",
-    "@angular/material": "22.3.3+sha-a5c6169",
-    "@angular/material-experimental": "22.3.3+sha-a5c6169",
-    "@angular/material-luxon-adapter": "22.3.3+sha-a5c6169",
-    "@angular/material-date-fns-adapter": "22.3.3+sha-a5c6169"
+    "@angular/material": "22.3.3+sha-a762c6a",
+    "@angular/material-experimental": "22.3.3+sha-a762c6a",
+    "@angular/material-luxon-adapter": "22.3.3+sha-a762c6a",
+    "@angular/material-date-fns-adapter": "22.3.3+sha-a762c6a"
   },
   "devDependencies": {
     "@angular/aria": "workspace:*",
