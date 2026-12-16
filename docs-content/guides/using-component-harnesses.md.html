@@ -46,7 +46,8 @@ tests for a <code>UserProfile</code> component, the code might look like this:</
 
 <span class="hljs-title function_">describe</span>(<span class="hljs-string">&#x27;my-component&#x27;</span>, <span class="hljs-function">() =&gt;</span> {
   <span class="hljs-title function_">beforeEach</span>(<span class="hljs-title function_">async</span> () =&gt; {
-    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({<span class="hljs-attr">imports</span>: [<span class="hljs-title class_">MyModule</span>], <span class="hljs-attr">declarations</span>: [<span class="hljs-title class_">UserProfile</span>]});
+    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({});
+    
     fixture = <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">createComponent</span>(<span class="hljs-title class_">UserProfile</span>);
     loader = <span class="hljs-title class_">TestbedHarnessEnvironment</span>.<span class="hljs-title function_">loader</span>(fixture);
   });
@@ -150,10 +151,7 @@ what the test might look like without using component harnesses:</p>
   <span class="hljs-keyword">let</span> <span class="hljs-attr">fixture</span>: <span class="hljs-title class_">ComponentFixture</span>&lt;<span class="hljs-title class_">IssueReportSelector</span>&gt;;
 
   <span class="hljs-title function_">beforeEach</span>(<span class="hljs-title function_">async</span> () =&gt; {
-    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({
-      <span class="hljs-attr">imports</span>: [<span class="hljs-title class_">IssueReportSelectorModule</span>],
-      <span class="hljs-attr">declarations</span>: [<span class="hljs-title class_">IssueReportSelector</span>],
-    });
+    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({});
 
     fixture = <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">createComponent</span>(<span class="hljs-title class_">IssueReportSelector</span>);
     fixture.<span class="hljs-title function_">detectChanges</span>();
@@ -177,10 +175,7 @@ what the test might look like without using component harnesses:</p>
   <span class="hljs-keyword">let</span> <span class="hljs-attr">loader</span>: <span class="hljs-title class_">HarnessLoader</span>;
 
   <span class="hljs-title function_">beforeEach</span>(<span class="hljs-title function_">async</span> () =&gt; {
-    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({
-      <span class="hljs-attr">imports</span>: [<span class="hljs-title class_">IssueReportSelectorModule</span>],
-      <span class="hljs-attr">declarations</span>: [<span class="hljs-title class_">IssueReportSelector</span>],
-    });
+    <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">configureTestingModule</span>({});
 
     fixture = <span class="hljs-title class_">TestBed</span>.<span class="hljs-title function_">createComponent</span>(<span class="hljs-title class_">IssueReportSelector</span>);
     fixture.<span class="hljs-title function_">detectChanges</span>();
