@@ -1928,18 +1928,17 @@ application context.</p>
       </div><p class="docs-api-property-name">
       <code>attachDomPortal: <code class="docs-api-property-type">(portal: DomPortal) =&gt; {
     const element = portal.element;
-    if (!element.parentNode &amp;&amp; (typeof ngDevMode === &#39;undefined&#39; || ngDevMode)) {
-        throw Error(&#39;DOM portal content must be attached to a parent node.&#39;);
+    if (element.parentNode) {
+        const anchorNode = this.outletElement.ownerDocument.createComment(&#39;dom-portal&#39;);
+        element.parentNode!.insertBefore(anchorNode, element);
+        super.setDisposeFn(() =&gt; {
+            if (anchorNode.parentNode) {
+                anchorNode.parentNode.replaceChild(element, anchorNode);
+            }
+        });
     }
-    const anchorNode = this.outletElement.ownerDocument.createComment(&#39;dom-portal&#39;);
-    element.parentNode!.insertBefore(anchorNode, element);
     this.outletElement.appendChild(element);
     this._attachedPortal = portal;
-    super.setDisposeFn(() =&gt; {
-        if (anchorNode.parentNode) {
-            anchorNode.parentNode.replaceChild(element, anchorNode);
-        }
-    });
 }</code></code>
     </p>
   </td>
