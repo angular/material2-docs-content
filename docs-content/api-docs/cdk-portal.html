@@ -1930,11 +1930,9 @@ application context.</p>
     const element = portal.element;
     if (element.parentNode) {
         const anchorNode = this.outletElement.ownerDocument.createComment(&#39;dom-portal&#39;);
-        element.parentNode!.insertBefore(anchorNode, element);
+        element.parentNode.insertBefore(anchorNode, element);
         super.setDisposeFn(() =&gt; {
-            if (anchorNode.parentNode) {
-                anchorNode.parentNode.replaceChild(element, anchorNode);
-            }
+            anchorNode.parentNode?.replaceChild(element, anchorNode);
         });
     }
     this.outletElement.appendChild(element);
