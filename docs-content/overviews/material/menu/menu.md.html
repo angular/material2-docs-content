@@ -45,7 +45,11 @@ your root menu and sub-menus, in addition to setting the <code>[matMenuTriggerFo
 that should trigger the sub-menu:</p>
 </div><div material-docs-example="menu-nested"
                              file="menu-nested-example.html"
-                             region="sub-menu"></div><div class="docs-markdown">
+                             region="sub-menu"></div><div class="docs-markdown"><p>If the structure of the menu comes from data, such as a configuration file or an API response, you
+can create a component that renders a <code>mat-menu</code> and uses itself recursively for each sub-menu:</p>
+</div><div material-docs-example="menu-dynamic-nested"
+                             file="dynamic-menu.html"
+                             ></div><div class="docs-markdown">
         <h3 id="context-menu" class="docs-header-link">
           Context menu
           <span header-link="context-menu"></span>

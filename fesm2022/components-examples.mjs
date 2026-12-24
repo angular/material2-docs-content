@@ -1999,6 +1999,16 @@ const EXAMPLE_COMPONENTS = {
     "primaryFile": "context-menu-example.ts",
     "importPath": "material/menu"
   },
+  "menu-dynamic-nested": {
+    "packagePath": "material/menu/menu-dynamic-nested",
+    "title": "Nested menu using dynamic data",
+    "componentName": "MenuDynamicNestedExample",
+    "files": ["menu-dynamic-nested-example.ts", "menu-dynamic-nested-example.html", "dynamic-menu.html"],
+    "selector": "menu-dynamic-nested-example",
+    "additionalComponents": ["DynamicMenu"],
+    "primaryFile": "menu-dynamic-nested-example.ts",
+    "importPath": "material/menu"
+  },
   "menu-harness": {
     "packagePath": "material/menu/menu-harness",
     "title": "Testing with MatMenuHarness",
@@ -4141,6 +4151,8 @@ async function loadExample(id) {
     case 'list-variants':
       return import('@angular/components-examples/material/list');
     case 'context-menu':
+      return import('@angular/components-examples/material/menu');
+    case 'menu-dynamic-nested':
       return import('@angular/components-examples/material/menu');
     case 'menu-harness':
       return import('@angular/components-examples/material/menu');

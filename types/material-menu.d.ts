@@ -32,6 +32,21 @@ declare class MenuNestedExample {
     static ɵcmp: i0.ɵɵComponentDeclaration<MenuNestedExample, "menu-nested-example", never, {}, {}, never, never, true, never>;
 }
 
+/** Data describing a single menu item. Items with `children` open a sub-menu. */
+interface MenuNode {
+    label: string;
+    disabled?: boolean;
+    children?: MenuNode[];
+}
+/**
+ * @title Nested menu using dynamic data
+ */
+declare class MenuDynamicNestedExample {
+    readonly animals: MenuNode[];
+    static ɵfac: i0.ɵɵFactoryDeclaration<MenuDynamicNestedExample, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<MenuDynamicNestedExample, "menu-dynamic-nested-example", never, {}, {}, never, never, true, never>;
+}
+
 /**
  * @title Testing with MatMenuHarness
  */
@@ -48,4 +63,4 @@ declare class ContextMenuExample {
     static ɵcmp: i0.ɵɵComponentDeclaration<ContextMenuExample, "context-menu-example", never, {}, {}, never, never, true, never>;
 }
 
-export { ContextMenuExample, MenuHarnessExample, MenuIconsExample, MenuNestedExample, MenuOverviewExample, MenuPositionExample };
+export { ContextMenuExample, MenuDynamicNestedExample, MenuHarnessExample, MenuIconsExample, MenuNestedExample, MenuOverviewExample, MenuPositionExample };
