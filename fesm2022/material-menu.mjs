@@ -1,9 +1,9 @@
 import * as i0 from '@angular/core';
-import { Component } from '@angular/core';
+import { Component, input, viewChild } from '@angular/core';
 import * as i3 from '@angular/material/icon';
 import { MatIconModule } from '@angular/material/icon';
 import * as i2 from '@angular/material/menu';
-import { MatMenuModule } from '@angular/material/menu';
+import { MatMenuModule, MatMenu } from '@angular/material/menu';
 import * as i1 from '@angular/material/button';
 import { MatButtonModule } from '@angular/material/button';
 
@@ -283,6 +283,199 @@ i0.ɵɵngDeclareClassMetadata({
   }]
 });
 
+class DynamicMenu {
+  nodes = input.required(...(ngDevMode ? [{
+    debugName: "nodes"
+  }] : []));
+  menu = viewChild.required(MatMenu, ...(ngDevMode ? [{
+    debugName: "menu"
+  }] : []));
+  static ɵfac = i0.ɵɵngDeclareFactory({
+    minVersion: "12.0.0",
+    version: "22.3.4",
+    ngImport: i0,
+    type: DynamicMenu,
+    deps: [],
+    target: i0.ɵɵFactoryTarget.Component
+  });
+  static ɵcmp = i0.ɵɵngDeclareComponent({
+    minVersion: "17.0.0",
+    version: "22.3.4",
+    type: DynamicMenu,
+    isStandalone: true,
+    selector: "dynamic-menu",
+    inputs: {
+      nodes: {
+        classPropertyName: "nodes",
+        publicName: "nodes",
+        isSignal: true,
+        isRequired: true,
+        transformFunction: null
+      }
+    },
+    viewQueries: [{
+      propertyName: "menu",
+      first: true,
+      predicate: MatMenu,
+      descendants: true,
+      isSignal: true
+    }],
+    ngImport: i0,
+    template: "<mat-menu>\n  @for (node of nodes(); track node) {\n    @if (node.children) {\n      <button mat-menu-item [disabled]=\"node.disabled\" [matMenuTriggerFor]=\"subMenu.menu()\">\n        {{node.label}}\n      </button>\n      <dynamic-menu #subMenu [nodes]=\"node.children\" />\n    } @else {\n      <button mat-menu-item [disabled]=\"node.disabled\">{{node.label}}</button>\n    }\n  }\n</mat-menu>\n",
+    dependencies: [{
+      kind: "component",
+      type: DynamicMenu,
+      selector: "dynamic-menu",
+      inputs: ["nodes"]
+    }, {
+      kind: "ngmodule",
+      type: MatMenuModule
+    }, {
+      kind: "component",
+      type: i2.MatMenu,
+      selector: "mat-menu",
+      inputs: ["backdropClass", "aria-label", "aria-labelledby", "aria-describedby", "xPosition", "yPosition", "overlapTrigger", "hasBackdrop", "class", "classList"],
+      outputs: ["closed", "close"],
+      exportAs: ["matMenu"]
+    }, {
+      kind: "component",
+      type: i2.MatMenuItem,
+      selector: "[mat-menu-item]",
+      inputs: ["role", "disabled", "disabledInteractive", "disableRipple"],
+      exportAs: ["matMenuItem"]
+    }, {
+      kind: "directive",
+      type: i2.MatMenuTrigger,
+      selector: "[mat-menu-trigger-for], [matMenuTriggerFor]",
+      inputs: ["mat-menu-trigger-for", "matMenuTriggerFor", "matMenuTriggerData", "matMenuTriggerRestoreFocus"],
+      outputs: ["menuOpened", "onMenuOpen", "menuClosed", "onMenuClose"],
+      exportAs: ["matMenuTrigger"]
+    }]
+  });
+}
+i0.ɵɵngDeclareClassMetadata({
+  minVersion: "12.0.0",
+  version: "22.3.4",
+  ngImport: i0,
+  type: DynamicMenu,
+  decorators: [{
+    type: Component,
+    args: [{
+      selector: 'dynamic-menu',
+      imports: [MatMenuModule],
+      template: "<mat-menu>\n  @for (node of nodes(); track node) {\n    @if (node.children) {\n      <button mat-menu-item [disabled]=\"node.disabled\" [matMenuTriggerFor]=\"subMenu.menu()\">\n        {{node.label}}\n      </button>\n      <dynamic-menu #subMenu [nodes]=\"node.children\" />\n    } @else {\n      <button mat-menu-item [disabled]=\"node.disabled\">{{node.label}}</button>\n    }\n  }\n</mat-menu>\n"
+    }]
+  }],
+  propDecorators: {
+    nodes: [{
+      type: i0.Input,
+      args: [{
+        isSignal: true,
+        alias: "nodes",
+        required: true
+      }]
+    }],
+    menu: [{
+      type: i0.ViewChild,
+      args: [i0.forwardRef(() => MatMenu), {
+        isSignal: true
+      }]
+    }]
+  }
+});
+class MenuDynamicNestedExample {
+  animals = [{
+    label: 'Vertebrates',
+    children: [{
+      label: 'Fishes',
+      children: [{
+        label: 'Baikal oilfish'
+      }, {
+        label: 'Bala shark'
+      }, {
+        label: 'Ballan wrasse'
+      }]
+    }, {
+      label: 'Reptiles',
+      children: [{
+        label: 'Banded Day Gecko'
+      }, {
+        label: 'Velociraptor',
+        disabled: true
+      }]
+    }, {
+      label: 'Birds'
+    }, {
+      label: 'Mammals'
+    }]
+  }, {
+    label: 'Invertebrates',
+    children: [{
+      label: 'Insects'
+    }, {
+      label: 'Molluscs'
+    }, {
+      label: 'Crustaceans'
+    }]
+  }];
+  static ɵfac = i0.ɵɵngDeclareFactory({
+    minVersion: "12.0.0",
+    version: "22.3.4",
+    ngImport: i0,
+    type: MenuDynamicNestedExample,
+    deps: [],
+    target: i0.ɵɵFactoryTarget.Component
+  });
+  static ɵcmp = i0.ɵɵngDeclareComponent({
+    minVersion: "14.0.0",
+    version: "22.3.4",
+    type: MenuDynamicNestedExample,
+    isStandalone: true,
+    selector: "menu-dynamic-nested-example",
+    ngImport: i0,
+    template: "<button matButton [matMenuTriggerFor]=\"animalMenu.menu()\">Animal index</button>\n<dynamic-menu #animalMenu [nodes]=\"animals\" />\n",
+    dependencies: [{
+      kind: "component",
+      type: DynamicMenu,
+      selector: "dynamic-menu",
+      inputs: ["nodes"]
+    }, {
+      kind: "ngmodule",
+      type: MatButtonModule
+    }, {
+      kind: "component",
+      type: i1.MatButton,
+      selector: "    button[matButton], a[matButton], button[mat-button], button[mat-raised-button],    button[mat-flat-button], button[mat-stroked-button], a[mat-button], a[mat-raised-button],    a[mat-flat-button], a[mat-stroked-button]  ",
+      inputs: ["matButton"],
+      exportAs: ["matButton", "matAnchor"]
+    }, {
+      kind: "ngmodule",
+      type: MatMenuModule
+    }, {
+      kind: "directive",
+      type: i2.MatMenuTrigger,
+      selector: "[mat-menu-trigger-for], [matMenuTriggerFor]",
+      inputs: ["mat-menu-trigger-for", "matMenuTriggerFor", "matMenuTriggerData", "matMenuTriggerRestoreFocus"],
+      outputs: ["menuOpened", "onMenuOpen", "menuClosed", "onMenuClose"],
+      exportAs: ["matMenuTrigger"]
+    }]
+  });
+}
+i0.ɵɵngDeclareClassMetadata({
+  minVersion: "12.0.0",
+  version: "22.3.4",
+  ngImport: i0,
+  type: MenuDynamicNestedExample,
+  decorators: [{
+    type: Component,
+    args: [{
+      selector: 'menu-dynamic-nested-example',
+      imports: [DynamicMenu, MatButtonModule, MatMenuModule],
+      template: "<button matButton [matMenuTriggerFor]=\"animalMenu.menu()\">Animal index</button>\n<dynamic-menu #animalMenu [nodes]=\"animals\" />\n"
+    }]
+  }]
+});
+
 class MenuHarnessExample {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
@@ -410,5 +603,5 @@ i0.ɵɵngDeclareClassMetadata({
   }]
 });
 
-export { ContextMenuExample, MenuHarnessExample, MenuIconsExample, MenuNestedExample, MenuOverviewExample, MenuPositionExample };
+export { ContextMenuExample, MenuDynamicNestedExample, MenuHarnessExample, MenuIconsExample, MenuNestedExample, MenuOverviewExample, MenuPositionExample };
 //# sourceMappingURL=material-menu.mjs.map

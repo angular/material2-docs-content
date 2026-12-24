@@ -1,0 +1,53 @@
+<span class="hljs-keyword">import</span> {<span class="hljs-title class_">Component</span>, input, viewChild} <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@angular/core&#x27;</span>;
+<span class="hljs-keyword">import</span> {<span class="hljs-title class_">MatButtonModule</span>} <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@angular/material/button&#x27;</span>;
+<span class="hljs-keyword">import</span> {<span class="hljs-title class_">MatMenu</span>, <span class="hljs-title class_">MatMenuModule</span>} <span class="hljs-keyword">from</span> <span class="hljs-string">&#x27;@angular/material/menu&#x27;</span>;
+
+<span class="hljs-comment">/** Data describing a single menu item. Items with `children` open a sub-menu. */</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">interface</span> <span class="hljs-title class_">MenuNode</span> {
+  <span class="hljs-attr">label</span>: <span class="hljs-built_in">string</span>;
+  <span class="hljs-attr">disabled</span>?: <span class="hljs-built_in">boolean</span>;
+  <span class="hljs-attr">children</span>?: <span class="hljs-title class_">MenuNode</span>[];
+}
+
+<span class="hljs-comment">/** Menu that renders a list of nodes and recursively creates a sub-menu for each nested list. */</span>
+<span class="hljs-meta">@Component</span>({
+  <span class="hljs-attr">selector</span>: <span class="hljs-string">&#x27;dynamic-menu&#x27;</span>,
+  <span class="hljs-attr">templateUrl</span>: <span class="hljs-string">&#x27;dynamic-menu.html&#x27;</span>,
+  <span class="hljs-attr">imports</span>: [<span class="hljs-title class_">MatMenuModule</span>],
+})
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">DynamicMenu</span> {
+  <span class="hljs-keyword">readonly</span> nodes = input.<span class="hljs-property">required</span>&lt;<span class="hljs-title class_">MenuNode</span>[]&gt;();
+  <span class="hljs-keyword">readonly</span> menu = viewChild.<span class="hljs-title function_">required</span>(<span class="hljs-title class_">MatMenu</span>);
+}
+
+<span class="hljs-comment">/**
+ * <span class="hljs-doctag">@title</span> Nested menu using dynamic data
+ */</span>
+<span class="hljs-meta">@Component</span>({
+  <span class="hljs-attr">selector</span>: <span class="hljs-string">&#x27;menu-dynamic-nested-example&#x27;</span>,
+  <span class="hljs-attr">templateUrl</span>: <span class="hljs-string">&#x27;menu-dynamic-nested-example.html&#x27;</span>,
+  <span class="hljs-attr">imports</span>: [<span class="hljs-title class_">DynamicMenu</span>, <span class="hljs-title class_">MatButtonModule</span>, <span class="hljs-title class_">MatMenuModule</span>],
+})
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MenuDynamicNestedExample</span> {
+  <span class="hljs-keyword">readonly</span> <span class="hljs-attr">animals</span>: <span class="hljs-title class_">MenuNode</span>[] = [
+    {
+      <span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Vertebrates&#x27;</span>,
+      <span class="hljs-attr">children</span>: [
+        {
+          <span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Fishes&#x27;</span>,
+          <span class="hljs-attr">children</span>: [{<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Baikal oilfish&#x27;</span>}, {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Bala shark&#x27;</span>}, {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Ballan wrasse&#x27;</span>}],
+        },
+        {
+          <span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Reptiles&#x27;</span>,
+          <span class="hljs-attr">children</span>: [{<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Banded Day Gecko&#x27;</span>}, {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Velociraptor&#x27;</span>, <span class="hljs-attr">disabled</span>: <span class="hljs-literal">true</span>}],
+        },
+        {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Birds&#x27;</span>},
+        {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Mammals&#x27;</span>},
+      ],
+    },
+    {
+      <span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Invertebrates&#x27;</span>,
+      <span class="hljs-attr">children</span>: [{<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Insects&#x27;</span>}, {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Molluscs&#x27;</span>}, {<span class="hljs-attr">label</span>: <span class="hljs-string">&#x27;Crustaceans&#x27;</span>}],
+    },
+  ];
+}

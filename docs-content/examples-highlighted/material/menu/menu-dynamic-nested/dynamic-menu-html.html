@@ -1,0 +1,12 @@
+<span class="hljs-tag">&lt;<span class="hljs-name">mat-menu</span>&gt;</span>
+  @for (node of nodes(); track node) {
+    @if (node.children) {
+      <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">mat-menu-item</span> [<span class="hljs-attr">disabled</span>]=<span class="hljs-string">&quot;node.disabled&quot;</span> [<span class="hljs-attr">matMenuTriggerFor</span>]=<span class="hljs-string">&quot;subMenu.menu()&quot;</span>&gt;</span>
+        {{node.label}}
+      <span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">dynamic-menu</span> #<span class="hljs-attr">subMenu</span> [<span class="hljs-attr">nodes</span>]=<span class="hljs-string">&quot;node.children&quot;</span> /&gt;</span>
+    } @else {
+      <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">mat-menu-item</span> [<span class="hljs-attr">disabled</span>]=<span class="hljs-string">&quot;node.disabled&quot;</span>&gt;</span>{{node.label}}<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    }
+  }
+<span class="hljs-tag">&lt;/<span class="hljs-name">mat-menu</span>&gt;</span>
