@@ -284,6 +284,7 @@ class TextFieldAutosizeTextareaExample {
       type: i3.CdkTextareaAutosize,
       selector: "textarea[cdkTextareaAutosize]",
       inputs: ["cdkAutosizeMinRows", "cdkAutosizeMaxRows", "cdkTextareaAutosize", "placeholder"],
+      outputs: ["cdkAutosizeHeightChanged"],
       exportAs: ["cdkTextareaAutosize"]
     }, {
       kind: "ngmodule",
