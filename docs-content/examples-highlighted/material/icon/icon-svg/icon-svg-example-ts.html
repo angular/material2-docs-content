@@ -12,12 +12,40 @@
   &lt;/svg&gt;
 `</span>;
 
+<span class="hljs-keyword">const</span> <span class="hljs-variable constant_">THUMBDOWN_ICON</span> =
+  <span class="hljs-string">`
+  &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;24px&quot; height=&quot;24px&quot;&gt;
+    &lt;path d=&quot;M0 0h24v24H0z&quot; fill=&quot;none&quot;/&gt;
+    &lt;path d=&quot;M15 3H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v1.91l.01.01L1 `</span> +
+  <span class="hljs-string">`14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 23l6.59-6.59c.36-.36.58-`</span> +
+  <span class="hljs-string">`.86.58-1.41V5c0-1.1-.9-2-2-2zm4 0v12h4V3h-4z&quot;/&gt;
+  &lt;/svg&gt;
+`</span>;
+
+<span class="hljs-keyword">const</span> <span class="hljs-variable constant_">HEART_ICON</span> =
+  <span class="hljs-string">`
+  &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;24px&quot; height=&quot;24px&quot;&gt;
+    &lt;path d=&quot;M0 0h24v24H0z&quot; fill=&quot;none&quot;/&gt;
+    &lt;path d=&quot;M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 `</span> +
+  <span class="hljs-string">`4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 `</span> +
+  <span class="hljs-string">`21.35z&quot;/&gt;
+  &lt;/svg&gt;
+`</span>;
+
+<span class="hljs-keyword">const</span> <span class="hljs-variable constant_">STAR_ICON</span> = <span class="hljs-string">`
+  &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;24px&quot; height=&quot;24px&quot;&gt;
+    &lt;path d=&quot;M0 0h24v24H0z&quot; fill=&quot;none&quot;/&gt;
+    &lt;path d=&quot;M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z&quot;/&gt;
+  &lt;/svg&gt;
+`</span>;
+
 <span class="hljs-comment">/**
  * <span class="hljs-doctag">@title</span> SVG icons
  */</span>
 <span class="hljs-meta">@Component</span>({
   <span class="hljs-attr">selector</span>: <span class="hljs-string">&#x27;icon-svg-example&#x27;</span>,
   <span class="hljs-attr">templateUrl</span>: <span class="hljs-string">&#x27;icon-svg-example.html&#x27;</span>,
+  <span class="hljs-attr">styleUrl</span>: <span class="hljs-string">&#x27;icon-svg-example.css&#x27;</span>,
   <span class="hljs-attr">imports</span>: [<span class="hljs-title class_">MatIconModule</span>],
 })
 <span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">IconSvgExample</span> {
@@ -25,9 +53,25 @@
     <span class="hljs-keyword">const</span> iconRegistry = <span class="hljs-title function_">inject</span>(<span class="hljs-title class_">MatIconRegistry</span>);
     <span class="hljs-keyword">const</span> sanitizer = <span class="hljs-title function_">inject</span>(<span class="hljs-title class_">DomSanitizer</span>);
 
-    <span class="hljs-comment">// Note that we provide the icon here as a string literal here due to a limitation in</span>
+    <span class="hljs-comment">// Note that we provide the icons as string literals here due to a limitation in</span>
     <span class="hljs-comment">// Stackblitz. If you want to provide the icon from a URL, you can use:</span>
     <span class="hljs-comment">// `iconRegistry.addSvgIcon(&#x27;thumbs-up&#x27;, sanitizer.bypassSecurityTrustResourceUrl(&#x27;icon.svg&#x27;));`</span>
     iconRegistry.<span class="hljs-title function_">addSvgIconLiteral</span>(<span class="hljs-string">&#x27;thumbs-up&#x27;</span>, sanitizer.<span class="hljs-title function_">bypassSecurityTrustHtml</span>(<span class="hljs-variable constant_">THUMBUP_ICON</span>));
+    iconRegistry.<span class="hljs-title function_">addSvgIconLiteral</span>(
+      <span class="hljs-string">&#x27;thumbs-down&#x27;</span>,
+      sanitizer.<span class="hljs-title function_">bypassSecurityTrustHtml</span>(<span class="hljs-variable constant_">THUMBDOWN_ICON</span>),
+    );
+
+    <span class="hljs-comment">// Icons can also be grouped into namespaces and referenced as `namespace:name`.</span>
+    iconRegistry.<span class="hljs-title function_">addSvgIconLiteralInNamespace</span>(
+      <span class="hljs-string">&#x27;reactions&#x27;</span>,
+      <span class="hljs-string">&#x27;heart&#x27;</span>,
+      sanitizer.<span class="hljs-title function_">bypassSecurityTrustHtml</span>(<span class="hljs-variable constant_">HEART_ICON</span>),
+    );
+    iconRegistry.<span class="hljs-title function_">addSvgIconLiteralInNamespace</span>(
+      <span class="hljs-string">&#x27;reactions&#x27;</span>,
+      <span class="hljs-string">&#x27;star&#x27;</span>,
+      sanitizer.<span class="hljs-title function_">bypassSecurityTrustHtml</span>(<span class="hljs-variable constant_">STAR_ICON</span>),
+    );
   }
 }
