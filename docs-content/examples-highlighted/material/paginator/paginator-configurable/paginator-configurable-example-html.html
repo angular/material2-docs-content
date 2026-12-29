@@ -22,6 +22,7 @@
 
   <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;demo-toggles&quot;</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">mat-slide-toggle</span> [(<span class="hljs-attr">ngModel</span>)]=<span class="hljs-string">&quot;hidePageSize&quot;</span>&gt;</span>Hide page size<span class="hljs-tag">&lt;/<span class="hljs-name">mat-slide-toggle</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">mat-slide-toggle</span> [(<span class="hljs-attr">ngModel</span>)]=<span class="hljs-string">&quot;hideWhenEmpty&quot;</span>&gt;</span>Hide when empty<span class="hljs-tag">&lt;/<span class="hljs-name">mat-slide-toggle</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">mat-slide-toggle</span> [(<span class="hljs-attr">ngModel</span>)]=<span class="hljs-string">&quot;showPageSizeOptions&quot;</span>&gt;</span>Show multiple page size options<span class="hljs-tag">&lt;/<span class="hljs-name">mat-slide-toggle</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">mat-slide-toggle</span> [(<span class="hljs-attr">ngModel</span>)]=<span class="hljs-string">&quot;showFirstLastButtons&quot;</span>&gt;</span>Show first/last buttons<span class="hljs-tag">&lt;/<span class="hljs-name">mat-slide-toggle</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">mat-slide-toggle</span> [(<span class="hljs-attr">ngModel</span>)]=<span class="hljs-string">&quot;disabled&quot;</span>&gt;</span>Disabled<span class="hljs-tag">&lt;/<span class="hljs-name">mat-slide-toggle</span>&gt;</span>
@@ -37,6 +38,7 @@
                [<span class="hljs-attr">showFirstLastButtons</span>]=<span class="hljs-string">&quot;showFirstLastButtons()&quot;</span>
                [<span class="hljs-attr">pageSizeOptions</span>]=<span class="hljs-string">&quot;showPageSizeOptions() ? pageSizeOptions() : []&quot;</span>
                [<span class="hljs-attr">hidePageSize</span>]=<span class="hljs-string">&quot;hidePageSize()&quot;</span>
+               [<span class="hljs-attr">hideWhenEmpty</span>]=<span class="hljs-string">&quot;hideWhenEmpty()&quot;</span>
                [<span class="hljs-attr">pageIndex</span>]=<span class="hljs-string">&quot;pageIndex()&quot;</span>
                <span class="hljs-attr">aria-label</span>=<span class="hljs-string">&quot;Select page&quot;</span> /&gt;</span>
 

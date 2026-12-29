@@ -1287,7 +1287,7 @@ class TableHttpExample {
       kind: "component",
       type: i1$5.MatPaginator,
       selector: "mat-paginator",
-      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "showFirstLastButtons", "selectConfig", "disabled"],
+      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "hideWhenEmpty", "showFirstLastButtons", "selectConfig", "disabled"],
       outputs: ["page"],
       exportAs: ["matPaginator"]
     }, {
@@ -1797,7 +1797,7 @@ class TableOverviewExample {
       kind: "component",
       type: i1$5.MatPaginator,
       selector: "mat-paginator",
-      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "showFirstLastButtons", "selectConfig", "disabled"],
+      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "hideWhenEmpty", "showFirstLastButtons", "selectConfig", "disabled"],
       outputs: ["page"],
       exportAs: ["matPaginator"]
     }]
@@ -1925,7 +1925,7 @@ class TablePaginationExample {
       kind: "component",
       type: i1$5.MatPaginator,
       selector: "mat-paginator",
-      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "showFirstLastButtons", "selectConfig", "disabled"],
+      inputs: ["color", "pageIndex", "length", "pageSize", "pageSizeOptions", "hidePageSize", "hideWhenEmpty", "showFirstLastButtons", "selectConfig", "disabled"],
       outputs: ["page"],
       exportAs: ["matPaginator"]
     }]

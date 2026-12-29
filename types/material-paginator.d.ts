@@ -10,6 +10,7 @@ declare class PaginatorConfigurableExample {
     pageIndex: i0.WritableSignal<number>;
     pageSizeOptions: i0.WritableSignal<number[]>;
     hidePageSize: i0.WritableSignal<boolean>;
+    hideWhenEmpty: i0.WritableSignal<boolean>;
     showPageSizeOptions: i0.WritableSignal<boolean>;
     showFirstLastButtons: i0.WritableSignal<boolean>;
     disabled: i0.WritableSignal<boolean>;
